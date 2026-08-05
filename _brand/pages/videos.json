@@ -1,0 +1,80 @@
+{
+  "page": "videos (overview)",
+  "type": "videos-index",
+  "note": "Each video has its own subdirectory under /videos/. All share the same template pattern with hero, player, description, chapters, related videos, and CTA.",
+  "videos": [
+    {
+      "path": "videos/welcome",
+      "title": "Welcome to NexusOS",
+      "subtitle": "Take a quick tour of NexusOS — the all-in-one operating system for agencies. See how every module works together to streamline your workflow.",
+      "pill": "Video",
+      "description": "In this product tour, we walk you through the entire NexusOS platform from start to finish. You'll see exactly how NexusOS replaces the patchwork of tools your agency currently relies on — consolidating project management, client communication, financial operations, and AI-powered creative tools into a single, unified dashboard. We start with a high-level overview of the NexusOS philosophy: why we built it, what problems it solves, and how agencies of every size can benefit from having one operating system that truly understands their workflow. From solopreneurs managing a handful of clients to large agencies coordinating dozens of projects simultaneously, NexusOS adapts to the way you work. The tour then dives into each core module — from the intuitive dashboard that gives you a bird's-eye view of every project and client, to the project management suite that keeps your team aligned and on track. You'll see the Advertiser Tracker in action, the Creator Library that keeps your customers informed and engaged, and a sneak peek at the Ad Library — our flagship feature that lets you generate creatives, copy, and campaign strategies with the power of artificial intelligence. Whether you're evaluating NexusOS for the first time or looking to get more out of your existing subscription, this video gives you a complete picture of what the platform can do. By the end, you'll understand why thousands of agencies are making the switch to NexusOS.",
+      "chapters": [
+        {"time": "0:00", "label": "Introduction"},
+        {"time": "0:45", "label": "Dashboard Overview"},
+        {"time": "2:30", "label": "Project Management"},
+        {"time": "4:15", "label": "Advertiser Tracker"},
+        {"time": "5:45", "label": "Creator Library"},
+        {"time": "7:00", "label": "Ad Library"}
+      ],
+      "related": [
+        {"path": "../ai-studio/", "pill": "Tutorial", "title": "Ad Library Tutorial", "desc": "Find winning ad creatives using the NexusOS Ad Library."},
+        {"path": "../build-workspace/", "pill": "Guide", "title": "Build Your Agency Workspace", "desc": "Step-by-step guide to building a profitable agency store."},
+        {"path": "../automations/", "pill": "Masterclass", "title": "Competitor Research Tutorial", "desc": "Deep dive into competitor analysis tools and market gaps."}
+      ]
+    },
+    {
+      "path": "videos/build-workspace",
+      "title": "Build Your Agency Workspace",
+      "subtitle": "Step-by-step guide to building and launching your agency workspace in NexusOS. Find your niche, analyze competitors, and launch with confidence.",
+      "pill": "Video",
+      "description": "Building a agency store that actually makes money requires more than just picking random products and hoping for the best. In this comprehensive guide, we walk you through the entire process — from identifying a profitable niche using NexusOS's product research tools, to analyzing your competition and setting up a store that converts visitors into buyers. You'll learn how to use NexusOS to spot trending products before they peak, evaluate supplier reliability, and build a product catalog that's optimized for high margins. We also cover the technical setup — from choosing your theme and configuring payment gateways to creating product descriptions that sell. The video wraps up with a launch checklist that ensures you haven't missed any critical steps before going live. Follow along step by step, and you'll have a fully operational agency store by the end.",
+      "chapters": [
+        {"time": "0:00", "label": "Introduction"},
+        {"time": "0:45", "label": "Finding Your Niche"},
+        {"time": "2:00", "label": "Competitor Research"},
+        {"time": "3:30", "label": "Product Selection"},
+        {"time": "5:00", "label": "Store Setup"},
+        {"time": "6:30", "label": "Launch Checklist"}
+      ],
+      "related": [
+        {"path": "../ai-studio/", "pill": "Tutorial", "title": "Ad Library Tutorial", "desc": "Find winning ad creatives using the NexusOS Ad Library."},
+        {"path": "../projects/", "pill": "Guide", "title": "Product Library Tutorial", "desc": "Organize and manage your product catalog."},
+        {"path": "../connect-slack/", "pill": "Setup", "title": "Connect Slack to NexusOS", "desc": "Link your Shopify store to NexusOS in under 2 minutes."}
+      ]
+    },
+    {
+      "path": "videos/ai-studio",
+      "title": "Ad Library Tutorial",
+      "pill": "Tutorial"
+    },
+    {
+      "path": "videos/automations",
+      "title": "Competitor Research Tutorial",
+      "pill": "Masterclass"
+    },
+    {
+      "path": "videos/projects",
+      "title": "Product Library Tutorial",
+      "pill": "Guide"
+    },
+    {
+      "path": "videos/tasks-time",
+      "title": "Portfolio Tutorial",
+      "pill": "Guide"
+    },
+    {
+      "path": "videos/connect-slack",
+      "title": "Connect Slack to NexusOS",
+      "pill": "Setup"
+    }
+  ],
+  "designPattern": {
+    "hero": "nx-vid-hero with nx-vid-pill (dot + 'Video' label), h1, p",
+    "player": "nx-vid-player with overlay play button (SVG triangle)",
+    "description": "nx-vid-body with h2 'About This Video' and multiple paragraphs",
+    "chapters": "nx-vid-chapters with h3 and ordered list (nx-vid-chapter-item with time + label)",
+    "related": "nx-vid-related-grid with nx-vid-card (thumbnail, pill, h4, p)",
+    "cta": "nx-vid-cta with indigo button"
+  }
+}

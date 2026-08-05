@@ -1,0 +1,76 @@
+{
+  "page": "solutions/sales-tracker",
+  "actualLabel": "Sales Tracker",
+  "directoryLabel": "finance",
+  "mismatchNote": "Directory name 'finance' does not match page eyebrow label 'Sales Tracker'",
+  "seo": {
+    "title": "Sales Tracker | NexusOS",
+    "metaDescription": "Visualize your pipeline, forecast revenue, and never miss a follow-up. Built for agencies that move fast."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Sales Tracker",
+      "title": "Track every deal from lead to close",
+      "subtitle": "Visualize your pipeline, forecast revenue, and never miss a follow-up. Built for agencies that move fast.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "Your entire pipeline in one view",
+      "intro": "Stop juggling spreadsheets and sticky notes. NexusOS Sales Tracker gives you a clean, visual pipeline that shows exactly where every deal stands â€” from first contact to signed contract.",
+      "body": "Drag and drop deals across custom stages, set automated follow-up reminders, and let deal velocity metrics show you which opportunities need attention. Revenue forecasting powered by your real pipeline data means no more guessing at next month's numbers.",
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80",
+      "imageAlt": "Sales Tracker interface showing deal pipeline and revenue metrics"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Sales Tracker",
+      "subheading": "Close more deals with less effort. Spend your time selling, not admin.",
+      "cards": [
+        {
+          "icon": "kanban",
+          "title": "Kanban Deal Stages",
+          "body": "Visualize your pipeline with drag-and-drop deal cards. Create custom stages that match your agency's exact sales process."
+        },
+        {
+          "icon": "trending",
+          "title": "Revenue Forecasting",
+          "body": "See projected revenue based on deal stage, probability, and historical close rates. Know what's coming before the month ends."
+        },
+        {
+          "icon": "bell",
+          "title": "Automated Follow-ups",
+          "body": "Never let a warm lead go cold. Get smart reminders based on deal activity and customize follow-up sequences for each stage."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Sales Tracker works",
+      "subheading": "From new lead to closed deal in three simple steps.",
+      "steps": [
+        { "number": 1, "title": "Add Your Deals", "body": "Import leads manually or connect your existing sources. Each deal gets a card in your pipeline with all the context you need." },
+        { "number": 2, "title": "Move Through Stages", "body": "Drag deals across your custom pipeline stages. Automated reminders keep you on top of every follow-up and deadline." },
+        { "number": 3, "title": "Close & Analyze", "body": "Win deals and track your performance. Win/loss analytics reveal patterns so you can refine your sales strategy over time." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to close more deals?",
+      "subtitle": "Start tracking your pipeline today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'finance' directory vs 'Sales Tracker' â€” content mismatch."
+}

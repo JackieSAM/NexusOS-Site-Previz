@@ -1,0 +1,76 @@
+{
+  "page": "solutions/portfolio",
+  "actualLabel": "Portfolio",
+  "directoryLabel": "tasks-time",
+  "mismatchNote": "Directory name 'tasks-time' does not match page eyebrow label 'Portfolio'",
+  "seo": {
+    "title": "Portfolio | NexusOS",
+    "metaDescription": "Build beautiful case studies and portfolio pages that win new clients. Drag, drop, and publish â€” no code required."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Portfolio",
+      "title": "Showcase your agency's best work",
+      "subtitle": "Build beautiful case studies and portfolio pages that win new clients. Drag, drop, and publish â€” no code required.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "Your agency's storefront",
+      "intro": "Your portfolio is often the first thing potential clients see. The NexusOS Portfolio builder lets you create stunning, professional case studies that showcase your results â€” without touching a line of code.",
+      "body": "Use the drag-and-drop builder to add project images, metrics, client testimonials, and detailed breakdowns of your work. Publish to a custom domain, track who's viewing your cases, and integrate client testimonials directly into your stories.",
+      "image": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80",
+      "imageAlt": "Portfolio builder interface showing drag-and-drop case study creation"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Portfolio",
+      "subheading": "Turn your best work into your best sales tool.",
+      "cards": [
+        {
+          "icon": "grid",
+          "title": "Drag & Drop Builder",
+          "body": "Build case studies visually with our intuitive drag-and-drop editor. Add images, text, metrics, and testimonials in minutes."
+        },
+        {
+          "icon": "globe",
+          "title": "Custom Domains",
+          "body": "Host your portfolio on your own domain for a seamless, professional experience that matches your agency's brand."
+        },
+        {
+          "icon": "chart",
+          "title": "Analytics & Insights",
+          "body": "Track views, engagement, and conversion on every case study. Know which projects resonate most with prospects."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Portfolio works",
+      "subheading": "From completed project to published case study in minutes.",
+      "steps": [
+        { "number": 1, "title": "Choose a Template", "body": "Start with a professionally designed template or build from scratch. Customise colours, fonts, and layout to match your brand." },
+        { "number": 2, "title": "Add Your Content", "body": "Drag and drop project images, metrics, testimonials, and detailed breakdowns. Our editor makes it easy to create compelling stories." },
+        { "number": 3, "title": "Publish & Share", "body": "Publish to a custom domain or share a link. Track who's viewing your cases and follow up with warm leads." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to showcase your best work?",
+      "subtitle": "Build your portfolio today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'tasks-time' directory vs 'Portfolio' â€” content mismatch. Uses British English spelling ('Customise')."
+}

@@ -1,0 +1,167 @@
+{
+  "page": "Homepage",
+  "slug": "/index.html",
+  "purpose": "Primary conversion page. Educate, demonstrate credibility, and drive signups. Moves from 'what is this?' → 'this solves my pain' → 'I should try it'.",
+  "layout_system": {
+    "container": "container-large (max-width: 80rem, centered, padding: 0 var(--padding-global, 2.5rem))",
+    "section_spacing": "padding: 7rem 2.5rem (hero gets extra 5rem top)",
+    "section_class": "section",
+    "hero_class": "section is-hero",
+    "tabs_class": "section is-tabs",
+    "content_visibility": "cv-auto (content-visibility: auto; contain-intrinsic-size: auto 500px)"
+  },
+  "section_order": [
+    "Hero",
+    "Modules Tabs (Product showcase)",
+    "Logo Strip (Social proof — brands)",
+    "Feature Cards (AI Crew, Sales Tracker, etc.)",
+    "AI Crew Orbit Section",
+    "Testimonials Carousel",
+    "AI Assistant Section",
+    "FAQ Accordion",
+    "Why Agencies Switch (Slider cards)",
+    "Revenue Tracking / Globe Section",
+    "Blog Posts Grid",
+    "Comparison Table (vs Trello, Asana, Zoho)",
+    "Pricing Section",
+    "Bottom CTA Grid",
+    "Footer"
+  ],
+  "component_patterns": {
+    "section_header": {
+      "class": "heading-wrap",
+      "variants": ["center-aligned", "left-aligned"],
+      "inner": "heading-layout > heading-layout-slot",
+      "children": ["heading-style-x (h1/h2/h3)", "paragraph-style-x (optional subcopy)"],
+      "spacing": "row-gap-6 (gap: 1.5rem between heading and paragraph)"
+    },
+    "eyebrow": {
+      "class": "eyebrow-wrap",
+      "variant_base": "eyebrow-wrap with icon",
+      "variant_text": "eyebrow-wrap without icon",
+      "style": "font-size: 0.8125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #4F46E5",
+      "usage": "Small label above section headings"
+    },
+    "buttons": {
+      "brand": {
+        "class": "button-wrap > .button",
+        "hover_effect": "button-bg-wrap with button-bg (default) and button-bg-hover (animated overlay)",
+        "content_wrap": "button-content (flex with gap for icon)",
+        "icon": "button-icon-main is-right (chevron SVG for action buttons)"
+      },
+      "common_text": ["Get Access", "Get started", "Sign in", "View product", "Talk to us", "Contact Sales", "Watch demo", "Start free trial", "Contact us"]
+    },
+    "cards": {
+      "sol_benefit_card": {
+        "class": "sol-benefit-card",
+        "structure": "sol-benefit-icon (SVG) + h3 + p",
+        "style": "background: #fff; border: 1px solid #0000001A; border-radius: 1.75rem; padding: 2rem;",
+        "hover": "box-shadow: 0 4px 24px rgba(0,0,0,0.06)"
+      },
+      "value_card": {
+        "class": "nx-about-value-card",
+        "structure": "nx-about-value-icon (SVG) + h3 + p",
+        "style": "background: #fff; border: 1px solid #0000001A; border-radius: 1.75rem; padding: 2rem;"
+      },
+      "blog_card": {
+        "class": "nx-blog-card",
+        "structure": "nx-blog-card-img (16:9 aspect-ratio) + nx-blog-card-body (pill + h3 + excerpt + link)",
+        "style": "border-radius: 1.75rem; overflow: hidden; border: 1px solid #0000001A;"
+      },
+      "price_card": {
+        "class": "nx-price-card",
+        "structure": "nx-price-card-head (icon + name) + price (amount + period) + description + feature list (ul) + CTA button",
+        "featured_variant": "class 'featured' — gradient background #818CF8 → #4F46E5, white text"
+      }
+    },
+    "grids": {
+      "auto_fit_cards": {
+        "class": "[class*='sol-benefits-grid'], [class*='nx-about-values-grid'], [class*='nx-price-cards-grid']",
+        "style": "display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.5rem;"
+      },
+      "two_column": {
+        "class": "[class*='sol-deepdive'], [class*='nx-contact-body'], [class*='nx-about-story'] > .container-inner",
+        "style": "display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;",
+        "mobile": "grid-template-columns: 1fr; gap: 2rem;"
+      }
+    },
+    "animations": {
+      "reveal": "class: nx-reveal — fades in + translateY on scroll via GSAP ScrollTrigger",
+      "reveal_child": "class: nx-reveal-child — staggers child elements",
+      "reduced_motion": "opacity: 1 !important; transform: none !important;"
+    }
+  },
+  "hero_section": {
+    "class": "section is-hero",
+    "layout": "container-large z-index-2",
+    "components": [
+      "Eyebrow with icon: 'NexusOS 2.0 is live!'",
+      "H1: 'Run your whole agency like one OS' (with italic emphasis on 'your whole agency')",
+      "Paragraph: 'Projects, tasks, GST invoicing, documents, an AI studio and a branded client portal — every tool your team opens all day.'",
+      "Button group: ['Get Access' (brand), 'Watch Video' (ghost with play icon)]",
+      "Background: animated wave SVG illustration with gradient fade overlay"
+    ],
+    "visual": "Hero wave illustration (SVG + WebP image with srcset), gradient fade overlay"
+  },
+  "tab_section": {
+    "class": "section is-tabs",
+    "heading": "NexusOS modules",
+    "subcopy": "Every tool your agency needs to run projects, invoicing, documents and clients, all in one account.",
+    "tabs": [
+      {"icon": "Finance SVG", "label": "Finance", "heading": "Track revenue, expenses, and profitability", "bg_color": "#10B981"},
+      {"icon": "Tasks & Time SVG", "label": "Tasks & Time", "heading": "Manage tasks, track time, and bill accurately", "bg_color": "#8B5CF6"},
+      {"icon": "Projects SVG", "label": "Projects", "heading": "Kanban boards, timelines, and milestones", "bg_color": "#3B82F6"},
+      {"icon": "Team SVG", "label": "Team Ops", "heading": "Team roles, permissions, and capacity planning", "bg_color": "#F59E0B"},
+      {"icon": "AI SVG", "label": "AI Studio", "heading": "AI-powered proposals, SOPs, and reports", "bg_color": "#EC4899"},
+      {"icon": "Document SVG", "label": "Document Hub", "heading": "Centralized document storage and sharing", "bg_color": "#6366F1"}
+    ],
+    "tab_visual": "Large screenshot image per tab showing the actual product UI"
+  },
+  "testimonial_section": {
+    "heading": "Loved by agency owners across India",
+    "testimonials_count": 8,
+    "format": "Quote card with rating stars, quote text, author name, title, company, and optional avatar image",
+    "social_proof_bar": "500+ agencies trust NexusOS"
+  },
+  "faq_section": {
+    "format": "Accordion with expandable items",
+    "items": [
+      {"q": "What is NexusOS?", "a": "NexusOS is an all-in-one agency operating system..."},
+      {"q": "Who is NexusOS for?", "a": "NexusOS is built for Indian agencies..."},
+      {"q": "How does GST invoicing work?", "a": "Just enter your client's GSTIN..."},
+      {"q": "Can I migrate from my current tools?", "a": "Yes, we support CSV imports..."},
+      {"q": "Is my data secure?", "a": "Yes, we use industry-standard encryption..."},
+      {"q": "What payment methods do you support?", "a": "We support UPI, credit/debit cards, and net banking..."}
+    ]
+  },
+  "comparison_table": {
+    "heading": "See how we stack up",
+    "competitors": ["Trello", "Asana", "Zoho"],
+    "features": [
+      "Project & task management",
+      "GST invoicing",
+      "UPI payment links",
+      "Client portal",
+      "AI assistant",
+      "GSTR-1 CSV + Tally XML",
+      "Team permissions",
+      "Client communication",
+      "Revenue tracking"
+    ],
+    "result": "NexusOS wins on India-specific features (GST, UPI, Tally) that competitors don't offer"
+  },
+  "pricing_section": {
+    "plans": [
+      {"name": "Starter", "price": "₹2,499/mo", "tagline": "For solo operators"},
+      {"name": "Growth", "price": "₹4,999/mo", "tagline": "For growing agencies", "featured": true},
+      {"name": "Scale", "price": "₹12,499/mo", "tagline": "For advanced workflows"}
+    ],
+    "cta": "See full pricing →"
+  },
+  "cta_patterns": {
+    "primary": "Button with gradient bg (#818CF8 → #4F46E5), white text, hover brightness shift",
+    "secondary": "Button with white bg, dark text, border #0000001A",
+    "ghost": "Transparent bg, dark text, border #0000001A",
+    "placement": "Every section ends with a CTA (button or link). Bottom CTA grid consolidates all solution offerings."
+  }
+}

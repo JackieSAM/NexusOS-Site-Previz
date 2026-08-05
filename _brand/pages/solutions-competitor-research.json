@@ -1,0 +1,76 @@
+{
+  "page": "solutions/competitor-research",
+  "actualLabel": "Competitor Research",
+  "directoryLabel": "automations",
+  "mismatchNote": "Directory name 'automations' does not match page eyebrow label 'Competitor Research'",
+  "seo": {
+    "title": "Competitor Research | NexusOS",
+    "metaDescription": "Track their ads, products, pricing, and strategies â€” all in one place. Stay ahead with actionable competitive intelligence."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Competitor Research",
+      "title": "Know what your competitors are doing",
+      "subtitle": "Track their ads, products, pricing, and strategies â€” all in one place. Stay ahead with actionable competitive intelligence.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "Competitive intelligence, simplified",
+      "intro": "The NexusOS Competitor Research tool gives you a clear view of what's happening across your competitive landscape. Track competitor stores, monitor their ad spend, analyse product catalogues, and compare pricing â€” without spending hours on manual research.",
+      "body": "Get weekly digest emails summarising key changes. Know the moment a competitor launches a new product, changes pricing, or ramps up ad spend. Make smarter decisions backed by real competitive data.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      "imageAlt": "Competitor Research dashboard showing market analysis data"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Competitor Research",
+      "subheading": "Never get blindsided by a competitor move again.",
+      "cards": [
+        {
+          "icon": "users",
+          "title": "Track Competitors",
+          "body": "Monitor competitor stores, product catalogues, and pricing changes in real-time. Add unlimited competitors to your watchlist."
+        },
+        {
+          "icon": "chart",
+          "title": "Monitor Ad Spend",
+          "body": "See how much competitors are spending on ads, which platforms they favour, and how their budget allocation shifts over time."
+        },
+        {
+          "icon": "bell",
+          "title": "Weekly Digests",
+          "body": "Get a weekly email summary of all competitor changes. New products, pricing shifts, ad launches â€” delivered to your inbox."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Competitor Research works",
+      "subheading": "Set it up once, stay informed forever.",
+      "steps": [
+        { "number": 1, "title": "Add Competitors", "body": "Enter competitor store URLs or brand names. The tool automatically discovers their products, ads, and pricing data." },
+        { "number": 2, "title": "Monitor Changes", "body": "We continuously track changes across products, pricing, ad creatives, and ad spend. Everything is logged in your dashboard." },
+        { "number": 3, "title": "Stay Ahead", "body": "Review insights, compare strategies, and make data-driven decisions. Weekly digests keep your team informed without the legwork." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to outsmart your competitors?",
+      "subtitle": "Start tracking your competitors today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'automations' directory vs 'Competitor Research' â€” significant content mismatch."
+}

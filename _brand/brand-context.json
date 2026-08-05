@@ -1,0 +1,173 @@
+{
+  "brand": {
+    "name": "NexusOS",
+    "tagline": "The operating system for modern agencies",
+    "hero_headline": "Run your whole agency like one OS",
+    "short_description": "Projects, tasks, GST invoicing, documents, an AI studio and a branded client portal ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â every tool your team opens all day, unified into one workspace.",
+    "company": "NexusOS Technologies Pvt Ltd",
+    "location": "4th Floor, WeWork Prestige Central, MG Road, Bengaluru, Karnataka",
+    "website": "https://www.nexusos.io",
+    "app_url": "https://www.nexpmx.com",
+    "login_url": "https://www.nexpmx.com/login",
+    "signup_url": "https://www.nexpmx.com/signup"
+  },
+
+  "brand_voice": {
+    "tone": "Confident, direct, Indian-agency native. No corporate fluff. Speaks like a seasoned agency operator talking to another operator.",
+    "personality": "Expert peer ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â not a vendor. We've run agencies ourselves. We know the pain of juggling 10 tools.",
+    "principles": [
+      "India-first: Features, examples, pricing, and compliance (GST, UPI, Tally) built for Indian agencies specifically.",
+      "Agency-operators talking to agency-operators: No generic SaaS speak. Every word reflects real agency experience.",
+      "Clear over clever: Headlines say exactly what the product does. No vague metaphors.",
+      "Benefit-driven features: Every feature is explained by the problem it solves, not just what it does."
+    ],
+    "do_not_say": [
+      "Leverage", "Synergy", "Paradigm shift", "Best-in-class", "Cutting-edge", "Game-changer",
+      "Revolutionary", "Next-gen", "Seamless", "Robust", "Enterprise-grade"
+    ],
+    "preferred_words": [
+      "Built for", "Actually works", "In one place", "No more", "Every tool your team opens all day",
+      "Designed for Indian agencies", "GST-compliant", "UPI", "Tally export"
+    ]
+  },
+
+  "target_audience": {
+    "primary": "Indian digital agency owners and operators (2-200 people)",
+    "secondary": "Freelancers and solo consultants transitioning to agency operations",
+    "tertiary": "International agencies with Indian operations or clients",
+    "pain_points": [
+      "Juggling 10+ tools for projects, invoicing, documents, client communication",
+      "GST compliance complexity and filing overhead",
+      "No unified view of agency operations (projects, finance, clients)",
+      "Wasting time on tool-switching instead of actual work",
+      "Client portal that looks unprofessional or doesn't exist",
+      "Cobbling together Trello, Zoho, WhatsApp, Google Drive, and bank transfers"
+    ],
+    "desires": [
+      "One place to run the entire agency",
+      "GST invoices that work without manual calculation",
+      "UPI payment collection from clients",
+      "Professional branded client portal",
+      "AI that actually helps with proposals, SOPs, status reports",
+      "Tally exports for CA"
+    ]
+  },
+
+  "company_values": {
+    "india_first": {
+      "title": "India-first",
+      "description": "Every feature is designed for Indian agencies ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â GST invoicing, UPI payments, Tally exports, and workflows that match how agencies in India actually operate.",
+      "evidence": "GSTIN auto-population, CGST/SGST splitting, GSTR-1 CSV export, Tally XML, UPI payment links, INR pricing"
+    },
+    "agency_grade": {
+      "title": "Agency-grade",
+      "description": "Built for the complexity of real agency operations ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â multi-client projects, team approvals, revenue tracking, and client portals.",
+      "evidence": "Kanban boards, timelines, milestones, team roles, capacity planning, P&L tracking, branded client portals"
+    },
+    "ai_native": {
+      "title": "AI-native",
+      "description": "AI isn't an add-on ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â it's woven into the platform. Draft SOPs, proposals, and status reports in seconds using your agency's own project data.",
+      "evidence": "AI assistant, AI search, automated reporting, proposal generation, SOP drafting from project data"
+    }
+  },
+
+  "design_tokens": {
+    "colors": {
+      "brand_primary": "#4F46E5",
+      "brand_light": "#818CF8",
+      "brand_dark": "#3730A3",
+      "ink": "#0B0B1A",
+      "neutral_white": "#FFFFFF",
+      "shade_10": "#0000001A",
+      "shade_40": "#00000066",
+      "shade_50": "#00000080",
+      "shade_60": "#00000099",
+      "shade_70": "#000000B3",
+      "gradient_brand": "linear-gradient(180deg, #818CF8, #4F46E5)",
+      "section_bg_light": "#F8FAFC",
+      "section_bg_indigo_tint": "#EEF2FF",
+      "section_bg_indigo_gradient": "linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%)"
+    },
+    "typography": {
+      "heading_font": "'Plus Jakarta Sans', sans-serif",
+      "body_font": "'Inter', sans-serif",
+      "h1_size": "3.5rem",
+      "h2_size": "3rem",
+      "h3_size": "2.5rem",
+      "body_size": "1rem",
+      "small_size": "0.875rem",
+      "eyebrow_size": "0.8125rem",
+      "h1_weight": 600,
+      "h2_weight": 600,
+      "h3_weight": 600,
+      "body_weight": 400
+    },
+    "spacing": {
+      "section_padding_large": "7rem",
+      "section_padding_default": "2.5rem",
+      "padding_global": "2.5rem",
+      "hero_extra_top": "5rem",
+      "card_padding": "2rem",
+      "card_border_radius": "1.75rem",
+      "grid_gap": "1.5rem",
+      "container_max_width": "80rem"
+    },
+    "breakpoints": {
+      "desktop": "992px+",
+      "tablet": "991px",
+      "mobile_landscape": "767px",
+      "mobile_portrait": "479px"
+    }
+  },
+
+  "global_components": {
+    "navigation": {
+      "type": "Mega-nav dropdown",
+      "logo": "NexusOS (SVG with brand icon + text)",
+      "items": [
+        {"label": "Modules", "type": "dropdown", "children": [
+          {"label": "Ad Library", "url": "/solutions/ad-library/", "badge": "HOT", "description": "Find inspiration, spy on competitors, and discover ad creatives"},
+          {"label": "Advertiser Tracker", "url": "/solutions/advertiser-tracker/", "badge": "TRENDING", "description": "Get alerts when competitors launch new ads"},
+          {"label": "Creator Library", "url": "/solutions/creator-library/", "badge": "NEW", "description": "Build your agency&#x27;s ultimate creator database"},
+          {"label": "Product Library", "url": "/solutions/product-library/", "description": "Track inventory, pricing, and supplier information"},
+          {"label": "Advertiser Library", "url": "/solutions/advertiser-library/", "description": "Monitor competitor ad accounts and ad spend"},
+          {"label": "Sales Tracker", "url": "/solutions/sales-tracker/", "description": "Visualize your pipeline and forecast revenue"}
+        ]}
+      ],
+      "cta_buttons": [
+        {"label": "Sign in", "url": "https://www.nexpmx.com/login", "style": "white"},
+        {"label": "Get Started", "url": "https://www.nexpmx.com/signup", "style": "brand"}
+      ]
+    },
+    "footer": {
+      "cta_heading": "Ready to boot up?",
+      "cta_paragraph": "The operating system for modern agencies",
+      "company_info": "NexusOS Technologies Pvt Ltd, 4th Floor, WeWork Prestige Central, MG Road, Bengaluru, Karnataka",
+      "language_switcher": ["en", "de", "fr", "nl", "es"],
+      "modules_column": [
+        {"label": "Ad Library", "url": "/solutions/ad-library/", "badge": "HOT"},
+        {"label": "Advertiser Tracker", "url": "/solutions/advertiser-tracker/", "badge": "TRENDING"},
+        {"label": "Creator Library", "url": "/solutions/creator-library/", "badge": "NEW"},
+        {"label": "Advertiser Library", "url": "/solutions/advertiser-library/"},
+        {"label": "Product Library", "url": "/solutions/product-library/"},
+        {"label": "Shop Library", "url": "/solutions/shop-library/"},
+        {"label": "Sales Tracker", "url": "/solutions/sales-tracker/"},
+        {"label": "Portfolio", "url": "/solutions/portfolio/"}
+      ],
+      "social_proof": "500+ agencies trust NexusOS"
+    },
+    "button_styles": [
+      {"name": "brand", "class": "button--brand", "gradient": "linear-gradient(180deg, #818CF8, #4F46E5)", "text_color": "#FFFFFF"},
+      {"name": "white", "class": "button--white", "bg": "#FFFFFF", "text_color": "#0B0B1A"},
+      {"name": "ghost", "class": "button--ghost", "border": "1px solid #0000001A", "text_color": "#0B0B1A"},
+      {"name": "indigo", "class": "button--indigo", "bg": "#4F46E5", "text_color": "#FFFFFF"}
+    ]
+  },
+
+  "known_issues": [
+    "Solution page eyebrow labels and folder names are now aligned to product names",
+    "Nav links in _parts/nav-full.html updated to new slug paths
+    "Footer links use correct new slugs.",
+    "Blog index lists articles that don't have corresponding HTML files yet (placeholder links)."
+  ]
+}

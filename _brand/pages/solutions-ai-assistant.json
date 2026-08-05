@@ -1,0 +1,76 @@
+{
+  "page": "solutions/ai-assistant",
+  "actualLabel": "AI Assistant",
+  "directoryLabel": "ai-search",
+  "mismatchNote": "Directory name 'ai-search' does not match page eyebrow label 'AI Assistant'",
+  "seo": {
+    "title": "AI Assistant | NexusOS",
+    "metaDescription": "Let AI handle the busywork. From writing proposals to analysing campaign data, the NexusOS AI Assistant gives your team hours back every week."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "AI Assistant",
+      "title": "AI that works like an extra team member",
+      "subtitle": "Let AI handle the busywork. From writing proposals to analysing campaign data, the NexusOS AI Assistant gives your team hours back every week.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "AI employees for your agency",
+      "intro": "The NexusOS AI Assistant isn't a chatbot â€” it's a team of AI employees that handle repetitive tasks so your people can focus on creative strategy and client relationships.",
+      "body": "Need a client proposal? Draft a campaign report? Suggest pricing for a new project? The AI Assistant does it all, learning your agency's style and preferences over time. Every output goes through a human approval inbox, so your team stays in control while letting AI handle the heavy lifting.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "imageAlt": "AI Assistant processing data and generating insights"
+    },
+    {
+      "type": "benefits",
+      "heading": "What the AI Assistant can do",
+      "subheading": "Give your team superpowers without adding headcount.",
+      "cards": [
+        {
+          "icon": "document",
+          "title": "Write Proposals",
+          "body": "Generate polished client proposals in minutes, not hours. The AI learns your tone, includes relevant case studies, and formats everything beautifully."
+        },
+        {
+          "icon": "chart",
+          "title": "Analyse Data",
+          "body": "Turn campaign data into actionable insights. The AI spots trends, flags underperforming ads, and suggests optimisations before you even ask."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Generate Reports",
+          "body": "Auto-generate client-ready reports with charts, insights, and recommendations. Export as PDF or share a live link in one click."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How the AI Assistant works",
+      "subheading": "Your new AI team member is ready to start in minutes.",
+      "steps": [
+        { "number": 1, "title": "Connect Your Data", "body": "Link your ad accounts, client data, and past proposals. The AI learns your agency's style, terminology, and preferences." },
+        { "number": 2, "title": "Give It Tasks", "body": "Ask the AI to draft a proposal, analyse a campaign, or generate a report. It works in seconds, not hours." },
+        { "number": 3, "title": "Review & Ship", "body": "All outputs land in your approval inbox. Review, tweak if needed, and send. Quality stays high, workload stays low." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to let AI handle the busywork?",
+      "subtitle": "Start your free trial today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout: hero (sol-hero), deep-dive (sol-deepdive), benefits (sol-benefits with 3 cards), how-it-works (sol-how with 3 steps), social-proof (sol-social), CTA (sol-cta). Uses nx-reveal / nx-reveal-child scroll animations."
+}

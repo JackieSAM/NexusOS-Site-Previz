@@ -1,0 +1,76 @@
+{
+  "page": "solutions/advertiser-tracker",
+  "actualLabel": "Advertiser Tracker",
+  "directoryLabel": "gst-invoicing",
+  "mismatchNote": "Directory name 'gst-invoicing' does not match page eyebrow label 'Advertiser Tracker'",
+  "seo": {
+    "title": "Advertiser Tracker | NexusOS",
+    "metaDescription": "Get instant alerts when competitors launch new ads, track their daily ad activity, and benchmark creative performance across your market."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Advertiser Tracker",
+      "title": "Never miss a competitor's new campaign",
+      "subtitle": "Get instant alerts when competitors launch new ads, track their daily ad activity, and benchmark creative performance across your market.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "Real-time ad intelligence that keeps you ahead",
+      "intro": "Stop losing track of winning stores and reliable suppliers. NexusOS Advertiser Tracker lets you Instant New-Ad Alerts, tag them by niche or business model, and keep a living database your whole team can reference.",
+      "body": "Set up tracking for your top competitors once, then let the system do the work. Daily scans capture every new ad, estimated spend change, and creative update. You focus on strategy â€” we handle the monitoring.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      "imageAlt": "Advertiser Tracker interface showing supplier profiles and store analytics"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Advertiser Tracker",
+      "subheading": "Spend less time searching and more time sourcing winning products.",
+      "cards": [
+        {
+          "icon": "bell",
+          "title": "Instant New-Ad Alerts",
+          "body": "Get notified within hours when a competitor launches a new ad. Be the first to see their latest creative angles and messaging."
+        },
+        {
+          "icon": "scan",
+          "title": "Daily Competitor Scan",
+          "body": "Our system scans competitor ad accounts every 24 hours. Track active ad counts, new creatives, and paused campaigns automatically."
+        },
+        {
+          "icon": "chart",
+          "title": "Creative Performance Benchmarks",
+          "body": "Compare your ad performance against competitor benchmarks. See average engagement, estimated spend, and creative longevity across your market."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Advertiser Tracker works",
+      "subheading": "Set up tracking in minutes, stay informed forever.",
+      "steps": [
+        { "number": 1, "title": "Add Competitors", "body": "Search for any advertiser or import competitor ad accounts. One click to start tracking their entire ad presence." },
+        { "number": 2, "title": "Configure Alerts", "body": "Choose what you want to be notified about â€” new ads, new campaigns, spend changes, or all of the above. Control your alert frequency." },
+        { "number": 3, "title": "Stay Ahead", "body": "Receive alerts in-app or via email. Review new competitor ads, analyze their strategy, and adapt your own campaigns faster." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to track your competitors in real-time??",
+      "subtitle": "Start monitoring competitor ads today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'gst-invoicing' directory vs 'Advertiser Tracker' â€” content mismatch. CTA heading contains double question mark '??' in original HTML."
+}

@@ -1,0 +1,76 @@
+{
+  "page": "solutions/shop-library",
+  "actualLabel": "Shop Library",
+  "directoryLabel": "document-hub",
+  "mismatchNote": "Directory name 'document-hub' does not match page eyebrow label 'Shop Library'",
+  "seo": {
+    "title": "Shop Library | NexusOS",
+    "metaDescription": "Save Shopify stores, track supplier ratings, monitor product sourcing, and keep all your shop intelligence in one place."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Shop Library",
+      "title": "Build your agency's supplier database",
+      "subtitle": "Save Shopify stores, track supplier ratings, monitor product sourcing, and keep all your shop intelligence in one place.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "Your team's shop intelligence hub",
+      "intro": "Stop losing track of winning stores and reliable suppliers. NexusOS Shop Library lets you save Shopify stores, tag them by niche or business model, and keep a living database your whole team can reference.",
+      "body": "Rate suppliers, track price changes over time, and capture store analytics like traffic estimates and product counts. When a client asks for store inspiration or a product sourcing recommendation, you'll have the answer in seconds.",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+      "imageAlt": "Shop Library interface showing supplier profiles and store analytics"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Shop Library",
+      "subheading": "Spend less time searching and more time sourcing winning products.",
+      "cards": [
+        {
+          "icon": "store",
+          "title": "Save Shopify Stores",
+          "body": "Bookmark any Shopify store with one click. Capture screenshots, product counts, theme details, and pricing at a glance."
+        },
+        {
+          "icon": "star",
+          "title": "Track Supplier Ratings",
+          "body": "Rate and review suppliers on reliability, shipping speed, and product quality. Share ratings across your team."
+        },
+        {
+          "icon": "trending",
+          "title": "Price Tracking",
+          "body": "Monitor pricing changes on competitor products. Get alerts when prices drop or rise so you can adjust strategy fast."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Shop Library works",
+      "subheading": "From discovery to organized database in three simple steps.",
+      "steps": [
+        { "number": 1, "title": "Save Stores", "body": "Use the Chrome Extension or add stores manually. Capture key details like theme, products, and pricing instantly." },
+        { "number": 2, "title": "Organize & Tag", "body": "Create collections by niche, business model, or campaign. Tag suppliers and rate them for quick team reference." },
+        { "number": 3, "title": "Reference & Source", "body": "Search your library when clients need inspiration or product recommendations. Make sourcing decisions backed by data." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to build your shop database?",
+      "subtitle": "Start saving stores and tracking suppliers today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'document-hub' directory vs 'Shop Library' â€” content mismatch."
+}

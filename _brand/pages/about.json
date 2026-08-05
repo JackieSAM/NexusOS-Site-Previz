@@ -1,0 +1,83 @@
+{
+  "page": "About Us",
+  "slug": "/about/index.html",
+  "title": "About NexusOS | The Agency Operating System",
+  "meta_description": "Projects, tasks, GST invoicing, documents, an AI studio and a branded client portal — every tool your team opens all day, unified into one workspace.",
+  "objective": "Build trust and emotional connection by telling the origin story. Establish credibility through mission, values, and social proof stats. Drive signups through the CTA.",
+  "sections": [
+    {
+      "name": "Hero",
+      "class": "nx-about-hero",
+      "eyebrow": "About us",
+      "heading": "We built the OS we wished we had",
+      "subcopy": "NexusOS was founded by agency operators who were tired of juggling 10+ tools for projects, billing, and client communication. We set out to build the unified workspace that every agency in India deserves.",
+      "spacing": {"padding_top": "6rem", "padding_bottom": "4rem"},
+      "background": "linear-gradient(180deg, #EEF2FF 0%, #FFFFFF 60%)"
+    },
+    {
+      "name": "Mission",
+      "class": "nx-about-mission",
+      "heading": "Our Mission",
+      "subcopy": "Our mission is to give every agency in India a single workspace to run projects, send GST invoices, collect UPI payments, and close clients — without duct-taping Trello, Zoho, and WhatsApp. We believe agency operations should be simple, connected, and built for the way Indian businesses actually work.",
+      "style": "text-align: center, max-width: 48rem"
+    },
+    {
+      "name": "Story",
+      "class": "nx-about-story",
+      "layout": "two-column grid (1fr 1fr, gap 3rem)",
+      "heading": "Born from real agency pain",
+      "paragraphs": [
+        "We ran a digital agency for five years. Every quarter, we tried a new tool to fix one bottleneck — a project tracker here, an invoicing app there, a client portal somewhere else. Nothing talked to anything. Our team spent more time updating tools than doing actual work.",
+        "In 2023, we decided to build the platform we couldn't find: one system that handles the entire agency lifecycle, from client intake to final payment, with GST compliance baked in from day one.",
+        "Two years and 500+ agencies later, NexusOS is the operating system that Indian agencies run on daily — from two-person studios to 200-seat agencies managing thousands of projects."
+      ],
+      "visual": {"type": "image", "src": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80", "alt": "NexusOS team collaboration"}
+    },
+    {
+      "name": "Values — What drives us",
+      "class": "nx-about-values",
+      "heading": "What drives us",
+      "subcopy": "Three principles shape every decision we make at NexusOS.",
+      "cards": [
+        {
+          "title": "India-first",
+          "description": "Every feature is designed for Indian agencies — GST invoicing, UPI payments, Tally exports, and workflows that match how agencies in India actually operate.",
+          "icon": "home (house SVG)",
+          "background_image": "https://images.unsplash.com/photo-1524492514790-7ebc9a0fe73c?w=600&q=80"
+        },
+        {
+          "title": "Agency-grade",
+          "description": "Built for the complexity of real agency operations — multi-client projects, team approvals, revenue tracking, and client portals that make your agency look professional.",
+          "icon": "star (SVG)",
+          "background_image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80"
+        },
+        {
+          "title": "AI-native",
+          "description": "AI isn't an add-on — it's woven into the platform. Draft SOPs, proposals, and status reports in seconds using your agency's own project data.",
+          "icon": "layers (SVG)",
+          "background_image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80"
+        }
+      ],
+      "card_style": "border-radius: 1.75rem; padding: 2rem; background: #fff; border: 1px solid #0000001A; position: relative; overflow: hidden"
+    },
+    {
+      "name": "Stats",
+      "class": "nx-about-stats",
+      "items": [
+        {"number": "500+", "label": "Agencies onboarded"},
+        {"number": "12,000+", "label": "Projects managed"},
+        {"number": "₹40Cr+", "label": "Invoiced through NexusOS"}
+      ],
+      "background": "linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%)"
+    },
+    {
+      "name": "CTA",
+      "class": "nx-about-cta",
+      "heading": "Ready to see it in action?",
+      "buttons": [
+        {"text": "Get started", "url": "https://www.nexpmx.com/signup", "style": "brand"},
+        {"text": "Talk to us", "url": "../contact/index.html", "style": "ghost"}
+      ]
+    }
+  ]
+}

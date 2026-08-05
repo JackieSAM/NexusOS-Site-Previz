@@ -1,0 +1,37 @@
+{
+  "page": "Contact",
+  "slug": "/contact/index.html",
+  "title": "Contact NexusOS | Get in Touch",
+  "meta_description": "Projects, tasks, GST invoicing, documents, an AI studio and a branded client portal — every tool your team opens all day, unified into one workspace.",
+  "objective": "Provide a way for prospects and existing users to get in touch. Capture leads via contact form and provide direct contact details for urgent inquiries.",
+  "sections": [
+    {
+      "name": "Hero",
+      "class": "nx-contact-hero",
+      "heading": "Get in Touch",
+      "subcopy": "Have a question or need help? We're here for you."
+    },
+    {
+      "name": "Contact Form",
+      "fields": [
+        {"label": "Name", "type": "text", "required": true},
+        {"label": "Email", "type": "email", "required": true},
+        {"label": "Company", "type": "text", "required": false},
+        {"label": "Message", "type": "textarea", "required": true}
+      ],
+      "cta": {"text": "Send Message", "style": "brand"}
+    },
+    {
+      "name": "Contact Details",
+      "items": [
+        {"type": "email", "value": "Not explicitly shown (form-based)"},
+        {"type": "address", "value": "Bengaluru, Karnataka"},
+        {"type": "phone", "value": "Not shown"}
+      ]
+    },
+    {
+      "name": "Map",
+      "description": "Embedded map showing Bengaluru location"
+    }
+  ]
+}

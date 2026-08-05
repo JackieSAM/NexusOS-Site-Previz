@@ -1,0 +1,76 @@
+{
+  "page": "solutions/product-library",
+  "actualLabel": "Product Library",
+  "directoryLabel": "projects",
+  "mismatchNote": "Directory name 'projects' does not match page eyebrow label 'Product Library'",
+  "seo": {
+    "title": "Product Library | NexusOS",
+    "metaDescription": "Track inventory, pricing, and supplier information from one clean dashboard. Import via CSV, scan barcodes, and keep everything in sync."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Product Library",
+      "title": "Manage your entire product catalog",
+      "subtitle": "Track inventory, pricing, and supplier information from one clean dashboard. Import via CSV, scan barcodes, and keep everything in sync.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "One source of truth for products",
+      "intro": "The NexusOS Product Library gives your agency a centralised hub for managing every product in your catalogue. Whether you're running a DTC brand or managing multiple client stores, keep all product data â€” images, specs, pricing, supplier info â€” in one place.",
+      "body": "Import products via CSV, add barcodes for inventory tracking, and set up automated alerts when stock runs low. Every product card includes images, specifications, pricing tiers, and supplier details, so your team always has the latest information at their fingertips.",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+      "imageAlt": "Product Library dashboard showing catalog management interface"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Product Library",
+      "subheading": "Stop juggling spreadsheets. Start managing products properly.",
+      "cards": [
+        {
+          "icon": "box",
+          "title": "Product Cards",
+          "body": "Every product gets a rich card with images, specs, pricing tiers, and supplier info. Visual, scannable, and always up to date."
+        },
+        {
+          "icon": "upload",
+          "title": "CSV Import/Export",
+          "body": "Import your entire catalogue via CSV in one go. Export data anytime for analysis, reporting, or migration to other platforms."
+        },
+        {
+          "icon": "barcode",
+          "title": "Barcode Support",
+          "body": "Generate and scan barcodes for quick inventory checks. Perfect for warehouse management and fulfilment workflows."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Product Library works",
+      "subheading": "From spreadsheet to structured catalogue in minutes.",
+      "steps": [
+        { "number": 1, "title": "Import Products", "body": "Upload via CSV or add products manually. The library auto-detects fields and organises everything into clean product cards." },
+        { "number": 2, "title": "Organise & Enrich", "body": "Categorise products, add images, set pricing tiers, and link supplier information. Keep your catalogue detailed and accurate." },
+        { "number": 3, "title": "Track & Sync", "body": "Monitor inventory levels, set low-stock alerts, and export data whenever you need it. Your catalogue stays in sync across teams." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to manage products smarter?",
+      "subtitle": "Start organising your catalogue today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'projects' directory vs 'Product Library' â€” content mismatch. Uses British English spelling ('organise', 'catalogue')."
+}

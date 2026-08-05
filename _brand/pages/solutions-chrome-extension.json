@@ -1,0 +1,76 @@
+{
+  "page": "solutions/chrome-extension",
+  "actualLabel": "Chrome Extension",
+  "directoryLabel": "desktop-app",
+  "mismatchNote": "Directory name 'desktop-app' does not match page eyebrow label 'Chrome Extension'",
+  "seo": {
+    "title": "Chrome Extension | NexusOS",
+    "metaDescription": "Capture products, ads, and competitor stores from any website and sync them instantly to your NexusOS workspace."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Chrome Extension",
+      "title": "One-click save from anywhere",
+      "subtitle": "Capture products, ads, and competitor stores from any website and sync them instantly to your NexusOS workspace.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "Your browsing superpower",
+      "intro": "Stop losing track of winning stores and reliable suppliers. NexusOS Chrome Extension lets you One-Click Save, tag them by niche or business model, and keep a living database your whole team can reference.",
+      "body": "The extension auto-detects what you're looking at â€” a product page, an ad, a Shopify store â€” and saves it with the right metadata. No manual data entry, no copy-pasting. Just click and it's saved.",
+      "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&q=80",
+      "imageAlt": "Chrome Extension interface showing supplier profiles and store analytics"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Chrome Extension",
+      "subheading": "Spend less time searching and more time sourcing winning products.",
+      "cards": [
+        {
+          "icon": "click",
+          "title": "One-Click Save",
+          "body": "Click the extension icon on any product page, ad, or store. Everything is captured and saved to your NexusOS workspace instantly."
+        },
+        {
+          "icon": "star",
+          "title": "Auto-Capture Details",
+          "body": "No more manual data entry. The extension automatically pulls product images, prices, descriptions, and store details."
+        },
+        {
+          "icon": "sync",
+          "title": "Universal Sync",
+          "body": "Saves directly to Product Library, Ad Library, or Shop Library. Your data lands exactly where you need it, ready to use."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Chrome Extension works",
+      "subheading": "From browsing to organized intelligence in three clicks.",
+      "steps": [
+        { "number": 1, "title": "Install the Extension", "body": "Add NexusOS to Chrome in seconds. Pin it to your toolbar for instant access from any webpage." },
+        { "number": 2, "title": "Browse & Click", "body": "When you spot something worth saving â€” a product, ad, or store â€” click the extension icon. It auto-detects the content type." },
+        { "number": 3, "title": "Review in NexusOS", "body": "Open NexusOS and find your saved items organized in the right module. Tag them, share with your team, and build on what you've collected." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to save everything with one click??",
+      "subtitle": "Install the extension and start capturing today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'desktop-app' directory vs 'Chrome Extension' â€” content mismatch. CTA heading contains double question mark '??' in original HTML."
+}

@@ -1,0 +1,107 @@
+{
+  "page": "privacy-policy",
+  "type": "legal",
+  "seo": {
+    "title": "Privacy Policy | NexusOS",
+    "metaDescription": "NexusOS privacy policy. Learn how we collect, use, and protect your data.",
+    "ogDescription": "NexusOS privacy policy. Learn how we collect, use, and protect your data."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "title": "Privacy Policy",
+      "lastUpdated": "January 1, 2025"
+    },
+    {
+      "type": "legal-body",
+      "sections": [
+        {
+          "heading": "Information We Collect",
+          "intro": "We collect information you provide directly to us when you create an account, use our services, or communicate with us. This includes:",
+          "list": [
+            {"term": "Account Information:", "definition": "Name, email address, company name, phone number, and billing details when you sign up for NexusOS."},
+            {"term": "Payment Information:", "definition": "Billing address and payment method details, processed securely through our payment providers. We do not store full credit card numbers on our servers."},
+            {"term": "Usage Data:", "definition": "Information about how you interact with NexusOS, including features used, pages viewed, actions taken, and time spent on the platform."},
+            {"term": "Client Data:", "definition": "Project details, client information, invoices, and other agency data you choose to store within NexusOS."},
+            {"term": "Communications:", "definition": "Messages you send us through support channels, emails, or feedback forms."}
+          ]
+        },
+        {
+          "heading": "How We Use Information",
+          "intro": "We use the information we collect to:",
+          "list": [
+            "Provide, maintain, and improve NexusOS and its features.",
+            "Process transactions and send related information, including invoices and payment confirmations.",
+            "Send technical notices, updates, security alerts, and support messages.",
+            "Respond to your comments, questions, and customer service requests.",
+            "Develop new products, services, features, and functionality.",
+            "Comply with legal obligations and enforce our terms.",
+            "Analyze usage patterns to improve user experience and platform performance."
+          ]
+        },
+        {
+          "heading": "Data Sharing",
+          "intro": "We do not sell your personal information. We may share your information only in the following circumstances:",
+          "list": [
+            {"term": "Service Providers:", "definition": "With third-party vendors who perform services on our behalf, such as payment processing, hosting, analytics, and customer support."},
+            {"term": "Legal Requirements:", "definition": "When required by law, regulation, legal process, or governmental request."},
+            {"term": "Business Transfers:", "definition": "In connection with a merger, acquisition, or sale of all or a portion of our assets, with appropriate notice to you."},
+            {"term": "With Your Consent:", "definition": "When you have given us explicit permission to share your information with third parties."}
+          ]
+        },
+        {
+          "heading": "Data Security",
+          "intro": "We take the security of your data seriously and implement industry-standard measures to protect it, including:",
+          "list": [
+            "Encryption of data in transit (TLS 1.2+) and at rest (AES-256).",
+            "Regular security audits and vulnerability assessments.",
+            "Role-based access controls for all internal systems.",
+            "Automated threat detection and monitoring.",
+            "SOC 2 Type II compliance for our infrastructure providers."
+          ],
+          "note": "While we strive to protect your data, no method of transmission over the Internet is 100% secure. We cannot guarantee absolute security."
+        },
+        {
+          "heading": "Your Rights",
+          "intro": "Depending on your location, you may have the following rights regarding your personal data:",
+          "list": [
+            {"term": "Access:", "definition": "Request a copy of the personal data we hold about you."},
+            {"term": "Correction:", "definition": "Request correction of inaccurate or incomplete data."},
+            {"term": "Deletion:", "definition": "Request deletion of your personal data, subject to certain exceptions."},
+            {"term": "Portability:", "definition": "Request a copy of your data in a structured, machine-readable format."},
+            {"term": "Objection:", "definition": "Object to the processing of your personal data for certain purposes."},
+            {"term": "Withdrawal of Consent:", "definition": "Withdraw consent at any time where we rely on consent to process your data."}
+          ],
+          "contactEmail": "privacy@nexusos.io"
+        },
+        {
+          "heading": "Cookies",
+          "text": "We use cookies and similar tracking technologies to collect and use personal information about your activity on our platform. For detailed information about the cookies we use and how to manage them, please see our Cookie Policy."
+        },
+        {
+          "heading": "Data Retention",
+          "text": "We retain your personal data only for as long as necessary to provide you with our services and for the purposes described in this policy. When you delete your account, we will remove your personal data within 30 days, except where we are required to retain certain information for legal or legitimate business purposes."
+        },
+        {
+          "heading": "Changes to This Policy",
+          "text": "We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new policy on this page and updating the \"Last updated\" date. We encourage you to review this policy periodically."
+        },
+        {
+          "heading": "Contact Us",
+          "company": "NexusOS Technologies Pvt Ltd",
+          "address": "4th Floor, WeWork Prestige Central, MG Road, Bengaluru, Karnataka, India",
+          "email": "privacy@nexusos.io"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Have questions about your data?",
+      "subtitle": "Our team is happy to answer any questions about how we handle your information.",
+      "actions": [
+        { "type": "primary", "text": "Contact us", "url": "mailto:privacy@nexusos.io" }
+      ]
+    }
+  ],
+  "designNotes": "Legal page layout: nx-legal-hero (simple h1 + date), nx-legal-body (container-inner with h2, p, ul), nx-legal-cta (simple CTA). No layout animation beyond nx-reveal."
+}

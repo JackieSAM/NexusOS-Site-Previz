@@ -1,0 +1,103 @@
+{
+  "page": "Pricing",
+  "slug": "/pricing/index.html",
+  "title": "Pricing | NexusOS",
+  "meta_description": "Projects, tasks, GST invoicing, documents, an AI studio and a branded client portal — every tool your team opens all day, unified into one workspace.",
+  "objective": "Convert visitors into paying customers. Present clear plan tiers, feature differentiation, and social proof. Reduce friction with free trial offer. FAQ addresses objections.",
+  "sections": [
+    {
+      "name": "Hero",
+      "class": "nx-price-hero-section",
+      "eyebrow": "Pricing",
+      "heading": "Simple, Transparent Pricing",
+      "subcopy": "Start free. Upgrade when you're ready. No hidden fees."
+    },
+    {
+      "name": "Pricing Cards",
+      "class": "nx-price-cards-section",
+      "plans": [
+        {
+          "name": "Starter",
+          "price": "₹2,499",
+          "period": "/mo",
+          "description": "Perfect for solo operators and small agencies getting started with NexusOS.",
+          "features": [
+            "Up to 10 active clients",
+            "Project & task management",
+            "Basic GST invoicing",
+            "Email support"
+          ],
+          "cta": {"text": "Get Started", "url": "https://www.nexpmx.com/signup", "style": "secondary"}
+        },
+        {
+          "name": "Growth",
+          "price": "₹4,999",
+          "period": "/mo",
+          "description": "Built for growing agencies that need full visibility and client management.",
+          "features": [
+            "Unlimited clients",
+            "GST invoicing & UPI payments",
+            "AI search & reporting",
+            "Client portal",
+            "Priority support"
+          ],
+          "cta": {"text": "Get Started", "url": "https://www.nexpmx.com/signup", "style": "primary"},
+          "featured": true,
+          "badge": "POPULAR"
+        },
+        {
+          "name": "Scale",
+          "price": "₹12,499",
+          "period": "/mo",
+          "description": "For agencies that need advanced workflows, automation, and dedicated support.",
+          "features": [
+            "Everything in Growth",
+            "Advanced automations",
+            "Custom integrations",
+            "Team permissions & roles",
+            "Dedicated account manager"
+          ],
+          "cta": {"text": "Contact Sales", "url": "../contact/index.html", "style": "secondary"}
+        }
+      ]
+    },
+    {
+      "name": "Feature Comparison",
+      "class": "nx-comparison-section",
+      "heading": "Compare Plans",
+      "subcopy": "See what's included in each plan to find the right fit for your agency.",
+      "rows": [
+        {"feature": "Active clients", "starter": "10", "growth": "Unlimited", "scale": "Unlimited"},
+        {"feature": "GST invoicing", "starter": "partial", "growth": "yes", "scale": "yes"},
+        {"feature": "UPI payment links", "starter": "no", "growth": "yes", "scale": "yes"},
+        {"feature": "Client portal", "starter": "no", "growth": "yes", "scale": "yes"},
+        {"feature": "AI assistant", "starter": "no", "growth": "yes", "scale": "yes"},
+        {"feature": "GSTR-1 CSV + Tally XML", "starter": "no", "growth": "yes", "scale": "yes"},
+        {"feature": "Advanced automations", "starter": "no", "growth": "no", "scale": "yes"},
+        {"feature": "Custom integrations", "starter": "no", "growth": "no", "scale": "yes"},
+        {"feature": "Dedicated account manager", "starter": "no", "growth": "no", "scale": "yes"}
+      ],
+      "cell_values": {"yes": "checkmark SVG", "no": "x SVG", "partial": "text 'partial'"}
+    },
+    {
+      "name": "FAQ",
+      "class": "nx-pricing-faq-section",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "Can I switch plans anytime?", "a": "Absolutely. You can upgrade or downgrade your plan at any time. Changes apply instantly and billing is prorated, so you only pay for what you use."},
+        {"q": "Is there a free trial?", "a": "Yes! Every plan comes with a 14-day free trial. No credit card required. You can explore all the features before committing."},
+        {"q": "What happens when I exceed my limits?", "a": "We'll notify you when you're approaching your plan limits. You can either upgrade to the next plan or manage your usage. We never cut off access abruptly — your work keeps flowing."}
+      ]
+    },
+    {
+      "name": "CTA",
+      "class": "nx-pricing-cta",
+      "heading": "Still have questions?",
+      "subcopy": "Our team is here to help you find the right plan for your agency.",
+      "buttons": [
+        {"text": "Contact us", "url": "../contact/index.html", "style": "indigo"},
+        {"text": "Start free trial", "url": "https://www.nexpmx.com/signup", "style": "white"}
+      ]
+    }
+  ]
+}

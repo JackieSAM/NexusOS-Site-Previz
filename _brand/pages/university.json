@@ -1,0 +1,31 @@
+{
+  "page": "University",
+  "slug": "/university/index.html",
+  "title": "NexusOS University | Learn to Run Your Agency Like a Pro",
+  "meta_description": "Projects, tasks, GST invoicing, documents, an AI studio and a branded client portal — every tool your team opens all day, unified into one workspace.",
+  "objective": "Educate users on agency management best practices. Position NexusOS as the authority on running an agency. Drive engagement and product adoption.",
+  "sections": [
+    {
+      "name": "Hero",
+      "heading": "Learn to Run Your Agency Like a Pro",
+      "subcopy": "Free courses on agency management, financial operations, and growth strategies."
+    },
+    {
+      "name": "Courses Grid",
+      "class": "nx-uni-courses-grid",
+      "card_style": "border-radius: 1.75rem; padding: 2rem; background: #fff; border: 1px solid #0000001A",
+      "courses": [
+        {"title": "Agency Foundations", "description": "Learn the fundamentals of setting up and running a successful digital agency.", "status": "Coming soon"},
+        {"title": "Financial Ops", "description": "Master GST invoicing, revenue tracking, and financial management for agencies.", "status": "Coming soon"},
+        {"title": "Growth Strategies", "description": "Scale your agency with proven client acquisition and retention strategies.", "status": "Coming soon"}
+      ]
+    },
+    {
+      "name": "CTA",
+      "heading": "Want to be notified when courses launch?",
+      "buttons": [
+        {"text": "Get notified", "url": "#", "style": "brand"}
+      ]
+    }
+  ]
+}

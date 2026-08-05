@@ -1,0 +1,105 @@
+{
+  "page": "cookie-policy",
+  "type": "legal",
+  "seo": {
+    "title": "Cookie Policy | NexusOS",
+    "metaDescription": "Learn about how NexusOS uses cookies to improve your experience.",
+    "ogDescription": "Learn about how NexusOS uses cookies to improve your experience."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "title": "Cookie Policy",
+      "lastUpdated": "January 1, 2025"
+    },
+    {
+      "type": "legal-body",
+      "sections": [
+        {
+          "heading": "What Are Cookies",
+          "text": "Cookies are small text files that are placed on your computer or mobile device when you visit a website. They are widely used to make websites work efficiently, provide a better user experience, and supply information to the site owners.",
+          "note": "Cookies can be \"persistent\" (remaining on your device until you delete them or they expire) or \"session-based\" (deleted when you close your browser)."
+        },
+        {
+          "heading": "How We Use Cookies",
+          "intro": "We use cookies to understand how you interact with NexusOS, remember your preferences, and improve our platform. Cookies help us with:",
+          "list": [
+            "Keeping you signed in across sessions.",
+            "Remembering your display preferences and settings.",
+            "Understanding which features you use most often.",
+            "Detecting and preventing security threats.",
+            "Measuring the effectiveness of our marketing campaigns."
+          ]
+        },
+        {
+          "heading": "Types of Cookies We Use",
+          "cookieTypes": [
+            {
+              "type": "Essential Cookies",
+              "description": "These cookies are necessary for NexusOS to function properly. Without them, core features like authentication, security, and session management would not work.",
+              "table": [
+                {"cookie": "session_id", "purpose": "Maintains your logged-in session", "duration": "Session"},
+                {"cookie": "csrf_token", "purpose": "Prevents cross-site request forgery attacks", "duration": "Session"},
+                {"cookie": "auth_token", "purpose": "Remembers your authentication state", "duration": "30 days"}
+              ]
+            },
+            {
+              "type": "Analytics Cookies",
+              "description": "These cookies help us understand how visitors interact with NexusOS by collecting and reporting information anonymously. This helps us improve the platform.",
+              "table": [
+                {"cookie": "_ga", "purpose": "Google Analytics — distinguishes unique users", "duration": "2 years"},
+                {"cookie": "_gid", "purpose": "Google Analytics — distinguishes users", "duration": "24 hours"},
+                {"cookie": "_gat", "purpose": "Google Analytics — throttles request rate", "duration": "1 minute"}
+              ]
+            },
+            {
+              "type": "Marketing Cookies",
+              "description": "These cookies are used to track visitors across websites and display ads that are relevant to the user. They are only set when you have consented to their use.",
+              "table": [
+                {"cookie": "_fbp", "purpose": "Facebook Pixel — measures ad effectiveness", "duration": "90 days"},
+                {"cookie": "_gcl_au", "purpose": "Google Ads — tracks conversions", "duration": "90 days"}
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Managing Cookies",
+          "intro": "You can control and manage cookies in several ways:",
+          "list": [
+            {"term": "Browser Settings:", "definition": "Most browsers allow you to block or delete cookies. Check your browser's help section for instructions."},
+            {"term": "Opt-Out Links:", "definition": "You can opt out of Google Analytics by installing the Google Analytics Opt-out Browser Add-on."},
+            {"term": "Our Cookie Banner:", "definition": "When you first visit NexusOS, you can choose which categories of cookies to accept via our cookie consent banner."}
+          ],
+          "note": "Please note that disabling certain cookies may affect the functionality of NexusOS."
+        },
+        {
+          "heading": "Third-Party Cookies",
+          "intro": "Some cookies are placed by third-party services that appear on our pages. We do not control these third-party cookies. Please refer to the relevant third party's privacy policy for more information:",
+          "links": [
+            {"text": "Google Analytics Privacy Policy", "url": "https://policies.google.com/privacy"},
+            {"text": "Facebook Privacy Policy", "url": "https://www.facebook.com/privacy/explanation"}
+          ]
+        },
+        {
+          "heading": "Changes to This Policy",
+          "text": "We may update this Cookie Policy from time to time to reflect changes in technology or legislation. We will notify you of any significant changes by posting the updated policy on this page."
+        },
+        {
+          "heading": "Contact Us",
+          "company": "NexusOS Technologies Pvt Ltd",
+          "address": "4th Floor, WeWork Prestige Central, MG Road, Bengaluru, Karnataka, India",
+          "email": "privacy@nexusos.io"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Have questions about cookies?",
+      "subtitle": "Our team is happy to explain how we use cookies and protect your privacy.",
+      "actions": [
+        { "type": "primary", "text": "Contact us", "url": "mailto:privacy@nexusos.io" }
+      ]
+    }
+  ],
+  "designNotes": "Legal page layout. Contains HTML tables for cookie categories — the only page in the site using table markup."
+}

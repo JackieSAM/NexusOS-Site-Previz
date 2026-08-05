@@ -1,0 +1,107 @@
+{
+  "page": "terms-and-conditions",
+  "type": "legal",
+  "seo": {
+    "title": "Terms and Conditions | NexusOS",
+    "metaDescription": "NexusOS terms and conditions. Read our terms of service.",
+    "ogDescription": "NexusOS terms and conditions. Read our terms of service."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "title": "Terms and Conditions",
+      "lastUpdated": "January 1, 2025"
+    },
+    {
+      "type": "legal-body",
+      "sections": [
+        {
+          "heading": "1. Acceptance of Terms",
+          "text": "By accessing or using NexusOS (\"the Service\"), you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use the Service. These terms constitute a legally binding agreement between you and NexusOS Technologies Pvt Ltd.",
+          "note": "We reserve the right to modify these terms at any time. Continued use of the Service after changes constitutes acceptance of the modified terms."
+        },
+        {
+          "heading": "2. Account Registration",
+          "intro": "To use NexusOS, you must create an account and provide accurate, complete information. You are responsible for:",
+          "list": [
+            "Maintaining the confidentiality of your account credentials.",
+            "All activities that occur under your account.",
+            "Notifying us immediately of any unauthorized use of your account."
+          ],
+          "note": "You must be at least 18 years of age to create an account. You may not share your account credentials with any third party."
+        },
+        {
+          "heading": "3. Payment Terms",
+          "intro": "NexusOS offers both free and paid subscription plans. For paid plans:",
+          "list": [
+            "All fees are quoted in Indian Rupees (INR) unless otherwise stated.",
+            "Subscriptions are billed on a recurring monthly or annual basis, depending on your chosen plan.",
+            "All payments are processed securely through our third-party payment providers.",
+            "Prices are exclusive of applicable taxes (including GST), which will be added to your invoice.",
+            "Refund requests must be made within 7 days of the charge. We evaluate refund requests on a case-by-case basis."
+          ],
+          "note": "We reserve the right to change pricing with 30 days' advance notice. Price changes will apply at the start of your next billing cycle."
+        },
+        {
+          "heading": "4. Intellectual Property",
+          "text": "All content, features, and functionality of NexusOS, including but not limited to text, graphics, logos, icons, images, software, and design, are the exclusive property of NexusOS Technologies Pvt Ltd and are protected by Indian and international copyright, trademark, and other intellectual property laws.",
+          "note": "You retain ownership of any data, content, or materials you upload to NexusOS. By using the Service, you grant us a limited license to process, store, and display your content solely for the purpose of providing the Service to you."
+        },
+        {
+          "heading": "5. Acceptable Use",
+          "intro": "You agree not to use NexusOS to:",
+          "list": [
+            "Violate any applicable laws or regulations.",
+            "Infringe on the intellectual property rights of others.",
+            "Transmit malicious software, spam, or harmful content.",
+            "Attempt to gain unauthorized access to other accounts or systems.",
+            "Interfere with or disrupt the Service or its infrastructure."
+          ]
+        },
+        {
+          "heading": "6. Limitation of Liability",
+          "intro": "To the maximum extent permitted by applicable law:",
+          "list": [
+            "NexusOS Technologies Pvt Ltd shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of your use of the Service.",
+            "Our total liability for any claim arising out of or relating to these terms or the Service shall not exceed the amount you paid to us in the 12 months preceding the claim.",
+            "The Service is provided \"as is\" without warranties of any kind, either express or implied."
+          ]
+        },
+        {
+          "heading": "7. Termination",
+          "intro": "We may suspend or terminate your access to the Service at any time, with or without cause, and with or without notice. Grounds for termination include, but are not limited to:",
+          "list": [
+            "Violation of these Terms and Conditions.",
+            "Non-payment of applicable fees.",
+            "Requests by law enforcement or government agencies."
+          ],
+          "note": "Upon termination, your right to use the Service ceases immediately. We will make your data available for export for 30 days following termination, after which it may be deleted."
+        },
+        {
+          "heading": "8. Governing Law",
+          "text": "These Terms and Conditions shall be governed by and construed in accordance with the laws of India. Any dispute arising out of or relating to these terms shall be subject to the exclusive jurisdiction of the courts in Bengaluru, Karnataka, India."
+        },
+        {
+          "heading": "9. Changes to These Terms",
+          "text": "We reserve the right to update these Terms and Conditions at any time. We will notify you of material changes by posting the updated terms on this page and, where appropriate, by email. Your continued use of the Service after any changes constitutes your acceptance of the new terms."
+        },
+        {
+          "heading": "10. Contact",
+          "company": "NexusOS Technologies Pvt Ltd",
+          "cin": "U72200KA2024PTC123456",
+          "address": "4th Floor, WeWork Prestige Central, MG Road, Bengaluru, Karnataka, India",
+          "email": "legal@nexusos.io"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Questions about our terms?",
+      "subtitle": "Reach out to our legal team and we'll be happy to help.",
+      "actions": [
+        { "type": "primary", "text": "Contact us", "url": "mailto:legal@nexusos.io" }
+      ]
+    }
+  ],
+  "designNotes": "Legal page layout. Same structure as privacy. Company incorporated as 'NexusOS Technologies Pvt Ltd' with CIN. Jurisdiction: Bengaluru, Karnataka, India."
+}

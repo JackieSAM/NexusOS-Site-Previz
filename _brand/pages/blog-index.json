@@ -1,0 +1,37 @@
+{
+  "page": "Blog Index",
+  "slug": "/blog/index.html",
+  "title": "Blog | NexusOS - Insights for Agency Owners",
+  "meta_description": "Tips, guides, and insights for running a more profitable agency. Learn about agency management, GST invoicing, and growth strategies.",
+  "objective": "Drive organic traffic, establish thought leadership, and nurture leads with educational content.",
+  "sections": [
+    {
+      "name": "Hero",
+      "class": "blog-hero",
+      "heading": "Insights for Agency Owners",
+      "subcopy": "Tips, guides, and strategies to run a more profitable agency."
+    },
+    {
+      "name": "Blog Grid",
+      "class": "nx-blog-grid",
+      "card_style": "border-radius: 1.75rem; overflow: hidden; border: 1px solid #0000001A; background: #fff",
+      "card_image_style": "width: 100%; aspect-ratio: 16/9; object-fit: cover",
+      "card_body_style": "padding: 1.5rem",
+      "articles": [
+        {"title": "NexusOS for Beginners: Your Complete Getting Started Guide", "category": "Guide", "url": "/blog/nexusos-for-beginners/"},
+        {"title": "Best Agency Management Platforms in 2025 (Compared)", "category": "Comparison", "url": "/blog/best-agency-platforms/"},
+        {"title": "Top 10 Software Tools Every Indian Agency Needs in 2025", "category": "List", "url": "/blog/best-agency-software/"},
+        {"title": "The Ultimate Agency Toolkit: 15 Tools to Supercharge Your Workflow", "category": "List", "url": "/blog/best-agency-tools/"},
+        {"title": "Best High-Ticket Products to Sell", "category": "Strategy", "url": "/blog/best-high-ticket-products/"}
+      ],
+      "placeholder_articles": [
+        "running-digital-agency-india",
+        "gst-invoicing-agencies",
+        "pricing-agency-services",
+        "client-portal-best-practices",
+        "building-agency-runs-without-you",
+        "switching-from-trello-to-all-in-one"
+      ]
+    }
+  ]
+}

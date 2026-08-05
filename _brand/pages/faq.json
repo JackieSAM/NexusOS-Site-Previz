@@ -1,0 +1,27 @@
+{
+  "page": "FAQ",
+  "slug": "/faq/index.html",
+  "title": "FAQ | NexusOS - Frequently Asked Questions",
+  "meta_description": "Projects, tasks, GST invoicing, documents, an AI studio and a branded client portal — every tool your team opens all day, unified into one workspace.",
+  "objective": "Address common objections and questions to reduce friction in the buying decision. Preempt support inquiries.",
+  "sections": [
+    {
+      "name": "Hero",
+      "class": "nx-faq-page-hero",
+      "heading": "Frequently Asked Questions",
+      "subcopy": "Everything you need to know about NexusOS."
+    },
+    {
+      "name": "FAQ List",
+      "type": "Accordion",
+      "items": [
+        {"q": "What is NexusOS?", "a": "NexusOS is an all-in-one agency operating system that combines project management, GST invoicing, client portal, document management, and AI tools into a single workspace."},
+        {"q": "Who is NexusOS for?", "a": "NexusOS is built for Indian digital agencies of all sizes — from solo freelancers to agencies with 200+ team members."},
+        {"q": "How does GST invoicing work?", "a": "Simply enter your client's GSTIN and we auto-populate CGST/SGST. You can generate invoices from any billable milestone and export GSTR-1 CSV and Tally XML."},
+        {"q": "Can I migrate from my current tools?", "a": "Yes. We support CSV imports from Trello, Asana, Zoho, and other popular tools. Our team can help with the migration process."},
+        {"q": "Is my data secure?", "a": "Yes. We use industry-standard encryption (AES-256 at rest, TLS 1.3 in transit), regular backups, and SOC 2 compliance practices."},
+        {"q": "What payment methods do you support?", "a": "We support UPI, credit/debit cards, and net banking for subscription payments. For client invoices, you can collect payments via UPI and bank transfer."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "page": "solutions/advertiser-library",
+  "actualLabel": "Advertiser Library",
+  "directoryLabel": "team-ops",
+  "mismatchNote": "Directory name 'team-ops' does not match page eyebrow label 'Advertiser Library'",
+  "seo": {
+    "title": "Advertiser Library | NexusOS",
+    "metaDescription": "Monitor competitor ad accounts, discover their latest creatives, and track ad spend estimates across every major platform."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Advertiser Library",
+      "title": "Track what your competitors are advertising",
+      "subtitle": "Monitor competitor ad accounts, discover their latest creatives, and track ad spend estimates across every major platform.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "Your competitive intelligence command center",
+      "intro": "Stop losing track of winning stores and reliable suppliers. NexusOS Advertiser Library lets you Monitor Competitor Ads, tag them by niche or business model, and keep a living database your whole team can reference.",
+      "body": "See exactly what ads your competitors are scaling, track changes in their ad spend, and get notified when they launch new campaigns. Know what's working before you test it yourself.",
+      "image": "https://images.unsplash.com/photo-1553729459-afe8f2e2882d?w=800&q=80",
+      "imageAlt": "Advertiser Library interface showing supplier profiles and store analytics"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Advertiser Library",
+      "subheading": "Spend less time searching and more time sourcing winning products.",
+      "cards": [
+        {
+          "icon": "eye",
+          "title": "Monitor Competitor Ads",
+          "body": "Watch any advertiser's Meta, Google, or TikTok account. See every active ad, creative format, and landing page they're running."
+        },
+        {
+          "icon": "image",
+          "title": "See Ad Creatives",
+          "body": "Browse competitor ad creatives before they go mainstream. Identify winning angles, hooks, and formats that are driving results."
+        },
+        {
+          "icon": "dollar",
+          "title": "Spend Estimates",
+          "body": "Get estimated ad spend data for any competitor. Understand their budget allocation and see how spend shifts over time."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Advertiser Library works",
+      "subheading": "From competitor watchlist to actionable intelligence in three steps.",
+      "steps": [
+        { "number": 1, "title": "Add Advertisers", "body": "Search for any brand or paste their ad account. Instantly pull in their active ads, platforms, and spend data." },
+        { "number": 2, "title": "Analyze & Compare", "body": "Compare ad strategies across competitors. See who's spending more, what creatives they're testing, and where they're finding wins." },
+        { "number": 3, "title": "Get Alerts & Stay Ahead", "body": "Set up alerts for new campaigns from your watched competitors. Be the first to know when they scale or shift strategy." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to spy on your competitors??",
+      "subtitle": "Start tracking competitor ads today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'team-ops' directory vs 'Advertiser Library' â€” content mismatch. CTA heading contains double question mark '??' in original HTML."
+}

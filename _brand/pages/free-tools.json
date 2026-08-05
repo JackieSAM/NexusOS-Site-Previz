@@ -1,0 +1,121 @@
+{
+  "page": "free-tools (overview/landing)",
+  "type": "tools-index",
+  "note": "This is a meta-page documenting all free tools. Each tool has its own subdirectory under /free-tools/. The primary navigation links to /free-tools/theme-detector/ and /free-tools/roas-calculator/.",
+  "tools": [
+    {
+      "path": "free-tools/theme-detector",
+      "title": "Theme Detector",
+      "metaDescription": "Find out what Shopify theme any store is using. Just enter the store URL.",
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "Free tool",
+          "title": "Theme Detector",
+          "subtitle": "Find out what Shopify theme any store is using. Just enter the store URL."
+        },
+        {
+          "type": "tool-input",
+          "label": "Enter a Shopify store URL",
+          "placeholder": "e.g. https://example-store.myshopify.com",
+          "button": "Detect Theme"
+        },
+        {
+          "type": "how-to-use",
+          "heading": "How to use",
+          "steps": [
+            {"number": "Step 1", "title": "Paste store URL", "body": "Copy the URL of any Shopify store you want to analyze."},
+            {"number": "Step 2", "title": "Click Detect", "body": "Our tool scans the store's source code to identify the theme."},
+            {"number": "Step 3", "title": "See results", "body": "Get the theme name, features, and pricing details."}
+          ]
+        },
+        {
+          "type": "educational-content",
+          "heading": "Why know your competitor's theme?",
+          "paragraphs": [
+            "Knowing what theme a successful Shopify store uses gives you a massive head start. Instead of spending weeks evaluating themes, you can immediately check if the one your competitor uses would work for your store too. It's not about copying — it's about making informed decisions.",
+            "Top-performing stores invest heavily in their theme selection. A well-chosen theme affects page speed, mobile experience, conversion rates, and SEO. When you see a store with great UX and beautiful design, finding out their theme tells you exactly which theme delivers that level of quality."
+          ],
+          "subheading": "How to choose the right Shopify theme",
+          "tips": [
+            {"title": "Start with your product type.", "body": "Some themes are built specifically for fashion, electronics, food, or digital products. Choose a theme that showcases your product type in the best way possible."},
+            {"title": "Prioritize mobile experience.", "body": "Over 70% of Shopify traffic comes from mobile devices. Always preview themes on mobile before purchasing. Check page load speed, navigation ease, and checkout flow on a phone."},
+            {"title": "Check customization options.", "body": "The best themes give you flexibility without requiring code. Look for drag-and-drop section builders, multiple page templates, and built-in conversion features like urgency timers and trust badges."},
+            {"title": "Read reviews and check the update history.", "body": "A theme with frequent updates and positive reviews is more likely to stay compatible with Shopify's latest features and security standards."}
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Want more tools like this?",
+          "subtitle": "NexusOS gives you AI-powered research, competitor analysis, and creative tools — all in one platform built for modern agencies.",
+          "button": "Get started with NexusOS",
+          "url": "https://www.nexpmx.com/signup"
+        }
+      ]
+    },
+    {
+      "path": "free-tools/roas-calculator",
+      "title": "ROAS Calculator",
+      "metaDescription": "Calculate your Return on Ad Spend instantly. Know if your ad campaigns are actually making money.",
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "Free tool",
+          "title": "ROAS Calculator",
+          "subtitle": "Calculate your Return on Ad Spend instantly. Know if your ad campaigns are actually making money."
+        },
+        {
+          "type": "tool-input",
+          "inputs": [
+            {"label": "Ad Spend (₹)", "placeholder": "e.g. 10000"},
+            {"label": "Revenue from Ads (₹)", "placeholder": "e.g. 45000"}
+          ],
+          "button": "Calculate ROAS"
+        },
+        {
+          "type": "how-to-use",
+          "heading": "How to use",
+          "steps": [
+            {"number": "Step 1", "title": "Enter your ad spend", "body": "Input the total amount you spent on your ad campaign."},
+            {"number": "Step 2", "title": "Enter revenue earned", "body": "Input the total revenue generated from those ads."},
+            {"number": "Step 3", "title": "Get your ROAS", "body": "See your ROAS value instantly with a performance rating."}
+          ]
+        },
+        {
+          "type": "educational-content",
+          "heading": "What is ROAS?",
+          "paragraphs": [
+            "ROAS stands for Return on Ad Spend. It measures how much revenue you earn for every rupee (or dollar) spent on advertising. If you spend ₹10,000 on ads and earn ₹40,000 in revenue, your ROAS is 4x — meaning you earned ₹4 for every ₹1 spent.",
+            "This is one of the most critical metrics for any business running paid ads. Without tracking ROAS, you're essentially guessing whether your ad campaigns are profitable or just burning cash."
+          ],
+          "subheading": "How to improve your ROAS",
+          "tips": [
+            {"title": "Optimize your targeting.", "body": "Use better audience segments, lookalike audiences, and interest layering to reach people who are more likely to convert. Wasting ad spend on irrelevant audiences is the #1 killer of ROAS."},
+            {"title": "Improve your landing page.", "body": "A high-performing ad means nothing if your landing page doesn't convert. Focus on page speed, clear copy, strong CTAs, and mobile optimization."},
+            {"title": "Test your creatives continuously.", "body": "Ad fatigue kills performance. Rotate creatives every 7-14 days and A/B test headlines, images, and offers to find what resonates."}
+          ],
+          "subheading2": "Good ROAS benchmarks",
+          "paragraphs2": [
+            "A ROAS of 4x is generally considered good for most industries, meaning you earn ₹4 for every ₹1 spent. However, the ideal ROAS varies:",
+            "E-commerce: 3x–6x is typical. Higher margins allow for lower ROAS thresholds. SaaS: 5x–8x is common due to higher lifetime customer value. Local businesses: 2x–4x can be profitable depending on average order value and repeat purchases.",
+            "The key is understanding your profit margins. A 4x ROAS might be amazing for one business but unprofitable for another — always calculate based on your actual costs."
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Want more tools like this?",
+          "subtitle": "NexusOS gives you AI-powered research, competitor analysis, and creative tools — all in one platform built for modern agencies.",
+          "button": "Get started with NexusOS",
+          "url": "https://www.nexpmx.com/signup"
+        }
+      ]
+    }
+  ],
+  "additionalTools": [
+    {"path": "free-tools/cpa-calculator", "title": "CPA Calculator"},
+    {"path": "free-tools/interest-explorer", "title": "Interest Explorer"},
+    {"path": "free-tools/numbers-breakdown", "title": "Numbers Breakdown"},
+    {"path": "free-tools/beroas-calculator", "title": "BEROAS Calculator"}
+  ],
+  "designNotes": "Free tools share a unique layout not used elsewhere: tool-hero (with diamond Free tool badge), tool-area (input card), content-section (how-to 3-column steps), content-section--alt (educational content), cta-section. Uses distinct CSS classes (tool-hero, tool-area, tool-card, etc.)."
+}

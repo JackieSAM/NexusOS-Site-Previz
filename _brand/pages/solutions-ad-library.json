@@ -1,0 +1,76 @@
+{
+  "page": "solutions/ad-library",
+  "actualLabel": "Ad Library",
+  "directoryLabel": "ai-studio",
+  "mismatchNote": "Directory name 'ai-studio' does not match page eyebrow label 'Ad Library'",
+  "seo": {
+    "title": "Ad Library | NexusOS",
+    "metaDescription": "Find inspiration, spy on competitors, and discover ad creatives that actually convert â€” across Meta, Google, and TikTok."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Ad Library",
+      "title": "Browse millions of winning ads",
+      "subtitle": "Find inspiration, spy on competitors, and discover ad creatives that actually convert â€” across Meta, Google, and TikTok.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "The ultimate ad inspiration engine",
+      "intro": "The NexusOS Ad Library is a searchable database of millions of ads from top brands worldwide. Filter by industry, ad format, platform, country, and more to find exactly what's working right now.",
+      "body": "See how long ads have been running, track engagement signals, and save winning creatives to your personal collections. It's the fastest way to understand what works in your niche â€” before you spend a single dollar on testing.",
+      "image": "https://images.unsplash.com/photo-1553729459-afe8f2e2882d?w=800&q=80",
+      "imageAlt": "Ad Library showing searchable database of digital advertisements"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Ad Library",
+      "subheading": "Cut your research time from days to minutes.",
+      "cards": [
+        {
+          "icon": "search",
+          "title": "Advanced Filters",
+          "body": "Search by industry, platform, ad format, country, date range, and more. Find exactly the ads you need in seconds."
+        },
+        {
+          "icon": "bookmark",
+          "title": "Save Collections",
+          "body": "Bookmark winning ads into themed collections. Build swipe files your whole team can reference and share."
+        },
+        {
+          "icon": "clock",
+          "title": "Track Ad Duration",
+          "body": "See how long ads have been running. Longer duration = better performance. Spot winners before your competitors."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Ad Library works",
+      "subheading": "From search to strategy in three steps.",
+      "steps": [
+        { "number": 1, "title": "Search & Filter", "body": "Enter your niche, competitor brand, or keyword. Use advanced filters to narrow down to exactly what you need." },
+        { "number": 2, "title": "Analyse & Save", "body": "Review ad creatives, copy, landing pages, and engagement data. Save winners to your personal collections." },
+        { "number": 3, "title": "Apply & Test", "body": "Use insights to inform your creative strategy. Build better ads faster with data-driven inspiration." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to discover winning ads?",
+      "subtitle": "Start browsing millions of ads today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: ai-studio directory vs 'Ad Library' content â€” directory name likely from an older naming scheme."
+}

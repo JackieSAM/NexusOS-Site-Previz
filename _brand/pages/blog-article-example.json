@@ -1,0 +1,24 @@
+{
+  "page": "blog/nexusos-for-beginners",
+  "type": "blog-article",
+  "seo": {
+    "title": "NexusOS for Beginners: Your Complete Getting Started Guide",
+    "metaDescription": "New to NexusOS? This guide walks you through everything — from setting up your first project to sending your first GST invoice.",
+    "ogDescription": "New to NexusOS? This guide walks you through everything — from setting up your first project to sending your first GST invoice."
+  },
+  "note": "Example blog article. There are 5 published articles (with full HTML) and 7 placeholder articles (blog POST frames referencing example articles from a template). Full body content to be extracted from HTML if needed.",
+  "publishedArticles": [
+    {"path": "blog/nexusos-for-beginners", "title": "NexusOS for Beginners: Your Complete Getting Started Guide"},
+    {"path": "blog/best-agency-tools", "title": "Best Agency Tools"},
+    {"path": "blog/best-agency-software", "title": "Best Agency Software"},
+    {"path": "blog/best-agency-platforms", "title": "Best Agency Platforms"},
+    {"path": "blog/best-high-ticket-products", "title": "Best High Ticket Products"}
+  ],
+  "placeholderArticles": [
+    "7 additional blog POST frames in blog/index.html referencing example articles from a template site — content not yet authored"
+  ],
+  "designPattern": {
+    "template": "Standard page layout (barba wrapper, global styles, nx-reveal animations)",
+    "content": "Blog articles follow the same page template as other content pages, using the standard HTML structure with nav, main, footer injection"
+  }
+}

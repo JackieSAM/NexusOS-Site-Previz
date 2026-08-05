@@ -1,0 +1,76 @@
+{
+  "page": "solutions/creator-library",
+  "actualLabel": "Creator Library",
+  "directoryLabel": "client-portal",
+  "mismatchNote": "Directory name 'client-portal' does not match page eyebrow label 'Creator Library'",
+  "seo": {
+    "title": "Creator Library | NexusOS",
+    "metaDescription": "Build your agency's ultimate creator database. Search by niche, save top talent, and track campaign performance â€” all in one place."
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Creator Library",
+      "title": "Discover and manage winning creators",
+      "subtitle": "Build your agency's ultimate creator database. Search by niche, save top talent, and track campaign performance â€” all in one place.",
+      "cta": {
+        "primary": { "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        "secondary": { "text": "Watch demo", "url": "#" }
+      }
+    },
+    {
+      "type": "deep-dive",
+      "title": "Your agency's creator talent pool",
+      "intro": "Stop hunting for creators on Instagram and TikTok. NexusOS Creator Library gives you a searchable, filterable database of thousands of influencers, UGC creators, and content talent â€” ready to plug into your next campaign.",
+      "body": "Search by niche, audience demographics, engagement rate, and platform. Save your favourite creators into custom lists and share them with your team. Every creator profile includes performance history, audience insights, and contact details.",
+      "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&q=80",
+      "imageAlt": "Creator Library interface showing influencer profiles and search filters"
+    },
+    {
+      "type": "benefits",
+      "heading": "Why agencies love Creator Library",
+      "subheading": "Spend less time searching and more time building partnerships that drive results.",
+      "cards": [
+        {
+          "icon": "search",
+          "title": "Smart Search",
+          "body": "Filter creators by niche, audience age, location, engagement rate, and platform. Find the perfect match in seconds."
+        },
+        {
+          "icon": "bookmark",
+          "title": "Save & Organize",
+          "body": "Create custom collections, tag creators by campaign, and build your shortlists for easy team collaboration."
+        },
+        {
+          "icon": "chart",
+          "title": "Track Performance",
+          "body": "Monitor how creators perform across campaigns. See reach, engagement, conversions, and ROI at a glance."
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "heading": "How Creator Library works",
+      "subheading": "From discovery to partnership in three simple steps.",
+      "steps": [
+        { "number": 1, "title": "Search & Discover", "body": "Browse our growing database of creators. Filter by platform, niche, audience demographics, and engagement metrics." },
+        { "number": 2, "title": "Save & Organize", "body": "Bookmark creators into custom lists. Tag them by campaign, tier, or content type for quick access when you need them." },
+        { "number": 3, "title": "Collaborate & Launch", "body": "Share shortlists with your team, reach out directly, and track campaign performance as creators deliver results." }
+      ]
+    },
+    {
+      "type": "social-proof",
+      "text": "500+ agencies trust NexusOS"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to find your next top creator?",
+      "subtitle": "Start building your creator database today. No credit card required.",
+      "actions": [
+        { "type": "primary", "text": "Get started", "url": "https://www.nexpmx.com/signup" },
+        { "type": "secondary", "text": "Watch demo", "url": "#" }
+      ]
+    }
+  ],
+  "designNotes": "Standard solution page layout. Note: 'client-portal' directory vs 'Creator Library' â€” content mismatch."
+}

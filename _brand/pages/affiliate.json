@@ -1,0 +1,51 @@
+{
+  "page": "Affiliate Program",
+  "slug": "/affiliate/index.html",
+  "title": "Affiliate Program | NexusOS",
+  "meta_description": "Projects, tasks, GST invoicing, documents, an AI studio and a branded client portal — every tool your team opens all day, unified into one workspace.",
+  "objective": "Recruit affiliates to promote NexusOS. Clearly explain commission structure, how it works, and address common questions.",
+  "sections": [
+    {
+      "name": "Hero",
+      "class": "nx-aff-hero",
+      "heading": "Earn 30% Recurring Commission",
+      "subcopy": "Join the NexusOS affiliate program and earn monthly recurring commissions for every agency you refer."
+    },
+    {
+      "name": "How It Works",
+      "steps": [
+        {"num": 1, "title": "Sign Up", "description": "Join the affiliate program in minutes. Get your unique referral link and marketing resources."},
+        {"num": 2, "title": "Share", "description": "Share NexusOS with your network. Use your link, banners, or email templates we provide."},
+        {"num": 3, "title": "Earn", "description": "Earn 30% recurring commission every month for the lifetime of the customer. Paid monthly."}
+      ]
+    },
+    {
+      "name": "Commission Details",
+      "rate": "30% recurring",
+      "cookie_duration": "90 days",
+      "payout_schedule": "Monthly",
+      "items": [
+        "30% recurring commission on every subscription you refer",
+        "90-day cookie window — you earn even if they take time to decide",
+        "Monthly payouts via UPI or bank transfer",
+        "Real-time dashboard to track your referrals and earnings",
+        "Marketing assets — banners, email templates, and social media content"
+      ]
+    },
+    {
+      "name": "FAQ",
+      "items": [
+        {"q": "When do I get paid?", "a": "Commissions are calculated monthly and paid out within 15 days of month-end."},
+        {"q": "What counts as a referral?", "a": "A referral is a new paying customer who signs up through your unique affiliate link within the 90-day cookie window."},
+        {"q": "Can I promote NexusOS on social media?", "a": "Absolutely. We encourage it. We'll provide you with graphics and copy to make it easy."}
+      ]
+    },
+    {
+      "name": "CTA",
+      "heading": "Ready to start earning?",
+      "buttons": [
+        {"text": "Join the program", "url": "#", "style": "brand"}
+      ]
+    }
+  ]
+}

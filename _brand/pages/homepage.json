@@ -1,0 +1,96 @@
+{
+  "page": "Homepage",
+  "slug": "/index.html",
+  "title": "NexusOS - Run Your Whole Agency Like One Operating System",
+  "meta_description": "NexusOS is the all-in-one agency operating system that combines projects, AI tools, invoicing, client portals, and team collaboration Ã¢â‚¬â€ every tool your team opens all day, unified into one workspace.",
+  "objective": "Educate visitors on what NexusOS is, build credibility, and drive signups. The page moves from broad awareness Ã¢â€ â€™ feature education Ã¢â€ â€™ social proof Ã¢â€ â€™ pricing Ã¢â€ â€™ conversion.",
+  "sections": [
+    {
+      "name": "Hero",
+      "class": "section is-hero",
+      "eyebrow": "NexusOS 2.0 is live!",
+      "heading": "Run your whole agency like one OS",
+      "emphasis": "your whole agency",
+      "subcopy": "NexusOS combines projects, AI tools, invoicing, client portals, and team collaboration into a single dashboard for your agency. Ã¢â‚¬â€ every tool your team opens all day.",
+      "cta_primary": {"text": "Get Access", "url": "https://www.nexpmx.com/signup", "style": "brand"},
+      "cta_secondary": {"text": "Watch Video", "url": "#", "style": "ghost"},
+      "visual": "Hero wave illustration with gradient fade overlay"
+    },
+    {
+      "name": "Modules Tabs",
+      "class": "section is-tabs",
+      "heading": "NexusOS modules",
+      "subcopy": "Every tool your agency needs to run projects, invoicing, documents and clients, all in one account.",
+      "content": "6-tab interface showing Sales Tracker, Portfolio, Product Library, Advertiser Library, Ad Library, Shop Library with product screenshots",
+      "cta": {"text": "View product", "url": "./solutions/ad-library/", "style": "brand"}
+    },
+    {
+      "name": "Logo Strip",
+      "description": "Social proof Ã¢â‚¬â€ brand logos of agencies using NexusOS"
+    },
+    {
+      "name": "Feature Cards",
+      "description": "Grid of benefit cards highlighting key features with icons"
+    },
+    {
+      "name": "AI Crew Orbit",
+      "description": "Animated visualization of AI agents with orbit animation"
+    },
+    {
+      "name": "Testimonials",
+      "heading": "Loved by agency owners across India",
+      "description": "Carousel of 8 testimonial quotes with ratings, names, titles, companies"
+    },
+    {
+      "name": "AI Assistant Section",
+      "description": "Deep-dive into AI capabilities"
+    },
+    {
+      "name": "FAQ",
+      "heading": "Frequently Asked Questions",
+      "type": "Accordion",
+      "items": [
+        {"q": "What is NexusOS?", "a": "NexusOS is an all-in-one agency operating system..."},
+        {"q": "Who is NexusOS for?", "a": "NexusOS is built for Indian agencies..."},
+        {"q": "How does GST invoicing work?", "a": "Just enter your client's GSTIN..."},
+        {"q": "Can I migrate from my current tools?", "a": "Yes, we support CSV imports..."},
+        {"q": "Is my data secure?", "a": "Yes, we use industry-standard encryption..."},
+        {"q": "What payment methods do you support?", "a": "We support UPI, credit/debit cards, and net banking..."}
+      ]
+    },
+    {
+      "name": "Why Agencies Switch",
+      "type": "Card slider",
+      "description": "Slider cards showing reasons agencies switch to NexusOS"
+    },
+    {
+      "name": "Revenue Tracking / Globe",
+      "description": "Visual section showing revenue tracking capabilities with globe illustration"
+    },
+    {
+      "name": "Blog Posts",
+      "heading": "Latest from the blog",
+      "description": "Grid of recent blog post cards"
+    },
+    {
+      "name": "Comparison Table",
+      "heading": "See how we stack up",
+      "description": "Feature comparison table vs Trello, Asana, Zoho",
+      "features": ["Project & task management", "GST invoicing", "UPI payment links", "Client portal", "AI assistant", "GSTR-1 CSV + Tally XML", "Team permissions", "Client communication", "Revenue tracking"]
+    },
+    {
+      "name": "Pricing",
+      "heading": "Simple, Transparent Pricing",
+      "subcopy": "Start free. Upgrade when you're ready. No hidden fees.",
+      "plans": [
+        {"name": "Starter", "price": "Ã¢â€šÂ¹2,499/mo", "feature_count": 4},
+        {"name": "Growth", "price": "Ã¢â€šÂ¹4,999/mo", "feature_count": 5, "featured": true},
+        {"name": "Scale", "price": "Ã¢â€šÂ¹12,499/mo", "feature_count": 5}
+      ]
+    },
+    {
+      "name": "Bottom CTA Grid",
+      "description": "Grid of links to all solution pages as final conversion push"
+    }
+  ]
+}

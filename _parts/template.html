@@ -1,0 +1,827 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{PAGE_TITLE}}</title>
+  <meta content="{{PAGE_DESCRIPTION}}" name="description">
+  <meta content="{{PAGE_KEYWORDS}}" name="keywords">
+  <meta content="{{PAGE_TITLE}}" property="og:title">
+  <meta content="{{PAGE_DESCRIPTION}}" property="og:description">
+  <meta content="assets/nexusos-og-image.png" property="og:image">
+  <meta content="{{PAGE_TITLE}}" name="twitter:title">
+  <meta content="{{PAGE_DESCRIPTION}}" name="twitter:description">
+  <meta content="assets/nexusos-og-image.png" name="twitter:image">
+  <meta property="og:type" content="website">
+  <meta content="summary_large_image" name="twitter:card">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://assets/css/nexusos-shared.7263db368.min.css" rel="stylesheet" type="text/css">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+  <script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
+  <link href="assets/nexusos-favicon.png" rel="icon" type="image/png">
+  <style>
+    body { width: 100%; }
+    textarea, input:matches([type="email"], [type="text"]) {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+    }
+  </style>
+  <link rel="alternate" hreflang="en" href="https://www.nexusos.io">
+  <style>.cv-auto{content-visibility:auto;contain-intrinsic-size:auto 500px}</style>
+
+  <!-- Template: Entrance animation initial states + nav/footer styles -->
+  <style>
+    /* --- nx-reveal entrance animations (initial state, GSAP takes over) --- */
+    .nx-reveal {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    .nx-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .nx-reveal-child {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .nx-reveal,
+      .nx-reveal-child {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* --- Simplified nav for subpages --- */
+    .mega-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      height: 4.5rem;
+    }
+    .mega-nav__bar {
+      position: relative;
+      height: 100%;
+    }
+    .mega-nav__bg {
+      position: absolute;
+      inset: 0;
+      background: transparent;
+      transition: background 0.3s ease, backdrop-filter 0.3s ease, box-shadow 0.3s ease;
+      z-index: -1;
+    }
+    .mega-nav.is-scrolled .mega-nav__bg {
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 rgba(0,0,0,0.06);
+    }
+    .mega-nav__container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .mega-nav__bar-start {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      gap: 2rem;
+    }
+    .mega-nav__bar-logo {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      width: 140px;
+      height: 40px;
+    }
+    .mega-nav__bar-logo svg {
+      width: 100%;
+      height: 100%;
+    }
+    .mega-nav__bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex: 1;
+      margin-left: 1rem;
+    }
+    .mega-nav__bar-list {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 0.25rem;
+    }
+    .mega-nav__bar-list.is--actions {
+      gap: 0.5rem;
+    }
+    .mega-nav__bar-list-item {
+      display: flex;
+      align-items: center;
+    }
+    .mega-nav__bar-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.5rem 0.875rem;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #1a1a2e;
+      text-decoration: none;
+      border-radius: 0.5rem;
+      transition: background 0.2s ease, color 0.2s ease;
+      line-height: 1;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+    .mega-nav__bar-link:hover {
+      background: rgba(0,0,0,0.04);
+    }
+    .mega-nav__bar-link.is--active {
+      color: #4F46E5;
+    }
+    .mega-nav__bar-link-label {
+      white-space: nowrap;
+    }
+    .mega-nav__bar-action {
+      display: flex;
+      align-items: center;
+    }
+    .button-wrap {
+      display: inline-flex;
+      text-decoration: none;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem 1.125rem;
+      border-radius: 100vw;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1;
+      transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+    .button--white {
+      background: #fff;
+      color: #1a1a2e;
+      border: 1px solid rgba(0,0,0,0.08);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    }
+    .button--white:hover {
+      background: #f5f5f7;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .button--indigo {
+      background: #4F46E5;
+      color: #fff;
+      border: 1px solid rgba(79,70,229,0.9);
+    }
+    .button--indigo:hover {
+      background: #4338CA;
+      box-shadow: 0 4px 12px rgba(79,70,229,0.3);
+    }
+    .button-content {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* --- Mobile hamburger --- */
+    .mega-nav__hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 40px;
+      height: 40px;
+      padding: 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      gap: 5px;
+      border-radius: 0.5rem;
+    }
+    .mega-nav__hamburger:hover {
+      background: rgba(0,0,0,0.04);
+    }
+    .mega-nav__hamburger-line {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: #1a1a2e;
+      border-radius: 2px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .mega-nav[data-menu-open="true"] .mega-nav__hamburger-line:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .mega-nav[data-menu-open="true"] .mega-nav__hamburger-line:nth-child(2) {
+      opacity: 0;
+    }
+    .mega-nav[data-menu-open="true"] .mega-nav__hamburger-line:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* --- Mobile overlay --- */
+    .mega-nav__mobile-overlay {
+      display: none;
+      position: fixed;
+      top: 4.5rem;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255,255,255,0.98);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      z-index: 999;
+      padding: 2rem;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .mega-nav[data-menu-open="true"] .mega-nav__mobile-overlay {
+      display: flex;
+      opacity: 1;
+    }
+    .mega-nav__mobile-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      width: 100%;
+    }
+    .mega-nav__mobile-list a {
+      display: block;
+      padding: 0.875rem 1rem;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      color: #1a1a2e;
+      text-decoration: none;
+      border-radius: 0.75rem;
+      transition: background 0.2s ease;
+    }
+    .mega-nav__mobile-list a:hover {
+      background: rgba(0,0,0,0.04);
+    }
+    .mega-nav__mobile-list a.is--active {
+      color: #4F46E5;
+    }
+    .mega-nav__mobile-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(0,0,0,0.06);
+    }
+    .mega-nav__mobile-actions .button {
+      width: 100%;
+      justify-content: center;
+      padding: 0.75rem 1.5rem;
+    }
+
+    @media (max-width: 991px) {
+      .mega-nav__bar-inner {
+        display: flex;
+      }
+      .mega-nav__burger {
+        display: flex;
+      }
+    }
+
+    /* --- Footer styles --- */
+    .footer_component {
+      background: #0B0B1A;
+      padding: 80px 0 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .footer_top-wrap {
+      position: relative;
+    }
+    .footer_grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 48px;
+    }
+    .footer_brand {
+      max-width: 300px;
+    }
+    .footer_brand-logo {
+      display: inline-flex;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+    .footer_brand-logo svg {
+      width: 140px;
+      height: 40px;
+    }
+    .footer_brand p {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      color: #B7BCD6;
+      line-height: 1.6;
+      margin-bottom: 1.25rem;
+    }
+    .footer_address {
+      font-family: 'Inter', Arial, sans-serif;
+      font-size: 13px;
+      color: #8A8FA8;
+      line-height: 1.7;
+      margin-top: 1rem;
+    }
+    .footer_local-wrap {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1.25rem;
+    }
+    .footer_local-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-family: 'Inter', Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: #8A8FA8;
+      text-decoration: none;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.06);
+      text-transform: uppercase;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .footer_local-link:hover,
+    .footer_local-link.w--current {
+      color: #fff;
+      background: rgba(255,255,255,0.08);
+    }
+    .footer_col h4 {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: #fff;
+      margin: 0 0 1.25rem;
+      line-height: 1;
+    }
+    .footer_col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.625rem;
+    }
+    .footer_col ul li a {
+      font-family: 'Inter', Arial, sans-serif;
+      font-size: 13.5px;
+      font-weight: 400;
+      color: #B7BCD6;
+      text-decoration: none;
+      transition: color 0.2s ease;
+      line-height: 1.4;
+    }
+    .footer_col ul li a:hover {
+      color: #fff;
+    }
+    .footer_bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 24px 0;
+      margin-top: 48px;
+    }
+    .footer_bottom p {
+      font-family: 'Inter', Arial, sans-serif;
+      font-size: 13px;
+      color: #8A8FA8;
+      margin: 0;
+    }
+
+    @media (max-width: 991px) {
+      .footer_grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 24px;
+      }
+      .footer_brand {
+        grid-column: 1 / -1;
+        max-width: 100%;
+      }
+    }
+    @media (max-width: 767px) {
+      .footer_component {
+        padding: 64px 0 0;
+      }
+      .footer_grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+  </style>
+
+  {{EXTRA_HEAD}}
+<script id="nx-ui-bootstrap">(function(d){var h=d.documentElement;h.className+=" nx-js";function f(){if(!window.__nxUI){h.className=h.className.replace(/\bnx-js\b/g,"");}}if(d.readyState==="loading"){d.addEventListener("DOMContentLoaded",f,{once:true});}else{f();}window.setTimeout(f,3000);})(document);</script><script src="../js/nx-ui.js" defer></script></head>
+<body data-barba="wrapper" class="theme-color-blue">
+<div class="page-wrapper">
+<div class="global_elements">
+<div class="styles-wrap">
+<div class="global-styles w-embed">
+<style>
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #6366f1;
+   outline-offset: 0.125rem;
+}
+
+/* Set color style to inherit */
+.inherit-color * {
+    color: inherit;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box !important;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box !important;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+
+.margin-0 {
+  margin: 0rem !important;
+}
+
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+/* Number Attributes */
+[data-number="-1"]{--number: initial;}[data-number="0"]{--number: 0;}[data-number="1"]{--number:1}[data-number="2"]{--number:2}[data-number="3"]{--number:3}[data-number="4"]{--number:4}[data-number="5"]{--number:5}[data-number="6"]{--number:6}
+[data-number="7"]{--number:7}[data-number="8"]{--number:8}[data-number="9"]{--number:9}[data-number="10"]{--number:10}[data-number="11"]{--number:11}[data-number="12"]{--number:12}[data-number="13"]{--number:13}[data-number="14"]{--number:14}[data-number="15"]{--number:15}
+[data-number="16"]{--number:16}[data-number="17"]{--number:17}[data-number="18"]{--number:18}[data-number="19"]{--number:19}[data-number="20"]{--number:20}[data-number="21"]{--number:21}[data-number="22"]{--number:22}[data-number="23"]{--number:23}[data-number="24"]{--number:24}[data-number="25"]{--number:25}
+[data-number="26"]{--number:26}[data-number="27"]{--number:27}[data-number="28"]{--number:28}[data-number="29"]{--number:29}[data-number="30"]{--number:30}[data-number="31"]{--number:31}[data-number="32"]{--number:32}[data-number="33"]{--number:33}[data-number="34"]{--number:34}[data-number="35"]{--number:35}
+[data-number="36"]{--number:36}[data-number="37"]{--number:37}[data-number="38"]{--number:38}[data-number="39"]{--number:39}[data-number="40"]{--number:40}[data-number="41"]{--number:41}[data-number="42"]{--number:42}[data-number="43"]{--number:43}[data-number="44"]{--number:44}[data-number="45"]{--number:45}
+[data-number="46"]{--number:46}[data-number="47"]{--number:47}[data-number="48"]{--number:48}[data-number="49"]{--number:49}[data-number="50"]{--number:50}[data-number="51"]{--number:51}[data-number="52"]{--number:52}[data-number="53"]{--number:53}[data-number="54"]{--number:54}[data-number="55"]{--number:55}
+[data-number="56"]{--number:56}[data-number="57"]{--number:57}[data-number="58"]{--number:58}[data-number="59"]{--number:59}[data-number="60"]{--number:60}[data-number="61"]{--number:61}[data-number="62"]{--number:62}[data-number="63"]{--number:63}[data-number="64"]{--number:64}[data-number="65"]{--number:65}
+[data-number="66"]{--number:66}[data-number="67"]{--number:67}[data-number="68"]{--number:68}[data-number="69"]{--number:69}[data-number="70"]{--number:70}[data-number="71"]{--number:71}[data-number="72"]{--number:72}[data-number="73"]{--number:73}[data-number="74"]{--number:74}[data-number="75"]{--number:75}
+[data-number="76"]{--number:76}[data-number="77"]{--number:77}[data-number="78"]{--number:78}[data-number="79"]{--number:79}[data-number="80"]{--number:80}[data-number="81"]{--number:81}[data-number="82"]{--number:82}[data-number="83"]{--number:83}[data-number="84"]{--number:84}[data-number="85"]{--number:85}
+[data-number="86"]{--number:86}[data-number="87"]{--number:87}[data-number="88"]{--number:88}[data-number="89"]{--number:89}[data-number="90"]{--number:90}[data-number="91"]{--number:91}[data-number="92"]{--number:92}[data-number="93"]{--number:93}[data-number="94"]{--number:94}[data-number="95"]{--number:95}
+[data-number="96"]{--number:96}[data-number="97"]{--number:97}[data-number="98"]{--number:98}[data-number="99"]{--number:99}[data-number="100"]{--number:100}
+
+/* Line Height Trim */
+:is([class*="u-text-style-"], h1, h2, h3, h4, h5, h6, p, blockquote) {
+	display: flow-root;
+}
+:is([class*="u-text-style-"], h1, h2, h3, h4, h5, h6, p, blockquote)::before {
+	content: "";
+	display: table;
+	margin-bottom: calc(-0.5lh + 0.36em);
+}
+:is([class*="u-text-style-"], h1, h2, h3, h4, h5, h6, p, blockquote)::after {
+	content: "";
+	display: table;
+	margin-bottom: calc(-0.5lh + 0.41em);
+}
+</style>
+</div>
+<div class="nexusos_css w-embed">
+<link href="{{DEPTH_PREFIX}}css/nexusos-animations.css" rel="stylesheet">
+</div>
+</div>
+
+<!-- ============ NAVIGATION ============ -->
+<nav data-menu-open="false" data-menu-wrap="" class="mega-nav">
+  <div class="mega-nav__bar">
+    <div class="mega-nav__bg"></div>
+    <div class="mega-nav__container">
+      <div class="mega-nav__bar-start">
+        <a aria-label="NexusOS - Go to homepage" data-menu-logo="" href="{{DEPTH_PREFIX}}index.html" class="mega-nav__bar-logo w-inline-block">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 40" fill="none" class="mega-nav__svg">
+            <circle cx="18" cy="20" r="16" fill="url(#n-logo-grad)"/>
+            <text x="12" y="25" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff">N</text>
+            <text x="40" y="26" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="currentColor" class="mega-nav__path-black">NexusOS</text>
+            <defs>
+              <linearGradient id="n-logo-grad" x1="2" y1="2" x2="34" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366F1"/>
+                <stop offset="1" stop-color="#4F46E5"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </a>
+        <div data-nav-list="" data-mobile-nav="" class="mega-nav__bar-inner">
+          <ul class="mega-nav__bar-list">
+            <li data-nav-list-item="" class="mega-nav__bar-list-item">
+              <a href="{{DEPTH_PREFIX}}solutions/creator-library" class="mega-nav__bar-link w-inline-block">
+                <span class="mega-nav__bar-link-label">Modules</span>
+              </a>
+            </li>
+            <li data-nav-list-item="" class="mega-nav__bar-list-item">
+              <a href="{{DEPTH_PREFIX}}blog/index.html" class="mega-nav__bar-link w-inline-block">
+                <span class="mega-nav__bar-link-label">Resources</span>
+              </a>
+            </li>
+            <li data-nav-list-item="" class="mega-nav__bar-list-item">
+              <a href="{{DEPTH_PREFIX}}pricing/index.html" class="mega-nav__bar-link w-inline-block{{PRICING_ACTIVE}}">
+                <span class="mega-nav__bar-link-label">Pricing</span>
+              </a>
+            </li>
+          </ul>
+          <ul data-nav-list-item="" class="mega-nav__bar-list is--actions">
+            <li class="mega-nav__bar-action">
+              <a aria-label="Sign in" href="https://www.nexpmx.com/login" target="_blank" class="button-wrap w-inline-block">
+                <div class="button button--white"><div class="button-content">Sign in</div></div>
+              </a>
+            </li>
+            <li class="mega-nav__bar-action">
+              <a aria-label="Get started" href="https://www.nexpmx.com/signup" target="_blank" class="button-wrap w-inline-block">
+                <div class="button button--indigo"><div class="button-content">Get started</div></div>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <button aria-label="Open menu" aria-expanded="false" class="mega-nav__hamburger" onclick="var nav=document.querySelector('.mega-nav');var isOpen=nav.getAttribute('data-menu-open')==='true';nav.setAttribute('data-menu-open',isOpen?'false':'true');this.setAttribute('aria-expanded',!isOpen);">
+          <span class="mega-nav__hamburger-line"></span>
+          <span class="mega-nav__hamburger-line"></span>
+          <span class="mega-nav__hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="mega-nav__mobile-overlay">
+    <ul class="mega-nav__mobile-list">
+      <li><a href="{{DEPTH_PREFIX}}solutions/creator-library">Modules</a></li>
+      <li><a href="{{DEPTH_PREFIX}}blog/index.html">Resources</a></li>
+      <li><a href="{{DEPTH_PREFIX}}pricing/index.html"{{PRICING_ACTIVE_MOBILE}}>Pricing</a></li>
+    </ul>
+    <div class="mega-nav__mobile-actions">
+      <a href="https://www.nexpmx.com/login" target="_blank" class="button-wrap w-inline-block">
+        <div class="button button--white"><div class="button-content">Sign in</div></div>
+      </a>
+      <a href="https://www.nexpmx.com/signup" target="_blank" class="button-wrap w-inline-block">
+        <div class="button button--indigo"><div class="button-content">Get started</div></div>
+      </a>
+    </div>
+  </div>
+</nav>
+<!-- ============ /NAVIGATION ============ -->
+
+<!-- ============ MAIN CONTENT ============ -->
+<main class="main-content">
+{{CONTENT}}
+</main>
+<!-- ============ /MAIN CONTENT ============ -->
+
+<!-- ============ FOOTER ============ -->
+<section class="section nx-cta-fan"><div class="container-large"><div class="cta_component"><ul data-refresh-scrolltrigger="" class="cta_list"><li class="cta_list-item"><a aria-label="Sales Tracker" href="./solutions/finance/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e074868147e3a7f7156c_Sales%20Tracker%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>Finance</div></div></li><li class="cta_list-item"><a aria-label="Portfolio" href="./solutions/tasks-time/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e074c5dccb4012165023_Portfolio%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>Tasks &amp; Time</div></div></li><li class="cta_list-item"><a aria-label="Shop Library" href="./solutions/document-hub/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e074de2b2ca67e878a78_Shop%20library%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>Document Hub</div></div></li><li class="cta_list-item"><a aria-label="Advertiser Library" href="./solutions/gst-invoicing/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e074bfb54ba3f6571247_Advertiser%20Tracker%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>GST Invoicing</div></div></li><li class="cta_list-item"><a aria-label="Ad Library" href="./solutions/ai-studio/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e074b802cb06a81d85d3_Ad%20Library%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>AI Studio</div></div></li><li class="cta_list-item"><a aria-label="Product Library" href="./solutions/projects/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e074d01e3ec0bc590952_Product%20Library%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>Projects</div></div></li><li class="cta_list-item"><a aria-label="Competitors" href="./solutions/automations/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e074bfb54ba3f6571244_Competitor%20Research%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>Automations</div></div></li><li class="cta_list-item"><a aria-label="Advertiser Library" href="./solutions/team-ops/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e0746be64ade385fe346_Advertiser%20Library%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>Team Ops</div></div></li><li class="cta_list-item"><a aria-label="AI Assistant" href="./solutions/ai-search/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69d1e0742699aad3185abac4_Magic%20AI%20Search%20-%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>AI Search</div></div></li><li class="cta_list-item"><a aria-label="Creator Library" href="./solutions/client-portal/index.html" class="cta_item-link w-inline-block"><img loading="eager" src="assets/69e8d03d9b256715df8b7efc_Creator%20Library%2C%20XLarge.svg" alt="" class="cta_icon-img" decoding="async" /></a><div class="cta_tooltip"><div>Client Portal</div></div></li></ul><div data-wf--heading-block--layout="center-aligned" class="heading-wrap w-variant-8f3c9782-a221-5903-b5cc-b92b540e7e17"><div data-wf--heading-block-layout--variant="h3" class="heading-layout w-variant-16a164d5-3d4d-66dc-875b-73ee724013b7"><div class="heading-layout-slot"><div data-number="21" data-wf--heading--heading-style="h3" class="heading-style-x w-variant-d8cb559a-0e1a-3989-1949-6adbe8654b44 w-richtext"><p>Launch your next client engagement today</p></div><div data-number="54" data-wf--paragraph--variant="regular" class="paragraph-style-x w-richtext text-rich-text text-color-shade-70"><p>Spin up your next project using smart templates across every module, tailored to your agency.</p></div></div></div></div></div></div></section><footer class="footer_component">
+  <div class="container-large" style="padding: 0 2rem;">
+    <div class="footer_grid">
+      <div class="footer_brand">
+        <a href="{{DEPTH_PREFIX}}index.html" class="footer_brand-logo" aria-label="NexusOS - Go to homepage">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 40" fill="none">
+            <circle cx="18" cy="20" r="16" fill="url(#footer-n-grad)"/>
+            <text x="12" y="25" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff">N</text>
+            <text x="40" y="26" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#B7BCD6">NexusOS</text>
+            <defs>
+              <linearGradient id="footer-n-grad" x1="2" y1="2" x2="34" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366F1"/>
+                <stop offset="1" stop-color="#4F46E5"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </a>
+        <p>The operating system for modern agencies</p>
+        <p class="footer_address">
+          NexusOS Technologies Pvt Ltd<br>
+          4th Floor, WeWork Prestige Central, MG Road<br>
+          Bengaluru, Karnataka
+        </p>
+        <div class="footer_local-wrap">
+          <a hreflang="en" href="/" aria-current="page" class="footer_local-link w--current">en</a>
+          <a hreflang="de" href="#" class="footer_local-link">de</a>
+          <a hreflang="fr" href="#" class="footer_local-link">fr</a>
+          <a hreflang="nl" href="#" class="footer_local-link">nl</a>
+          <a hreflang="es" href="#" class="footer_local-link">es</a>
+        </div>
+      </div>
+
+      <div class="footer_col">
+        <h4>Modules</h4>
+        <ul>
+          <li><a href="{{DEPTH_PREFIX}}solutions/creator-library">Creator Library</a></li>
+          <li><a href="{{DEPTH_PREFIX}}solutions/magic-ai-search">AI Assistant</a></li>
+          <li><a href="{{DEPTH_PREFIX}}solutions/ad-library">Ad Library</a></li>
+          <li><a href="{{DEPTH_PREFIX}}solutions/competitor-research">Competitor Research</a></li>
+          <li><a href="{{DEPTH_PREFIX}}solutions/portfolio">Portfolio</a></li>
+          <li><a href="{{DEPTH_PREFIX}}solutions/product-library">Product Library</a></li>
+        </ul>
+      </div>
+
+      <div class="footer_col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="{{DEPTH_PREFIX}}blog/index.html">Blog</a></li>
+          <li><a href="{{DEPTH_PREFIX}}free-tools/roas-calculator">ROAS Calculator</a></li>
+          <li><a href="{{DEPTH_PREFIX}}free-tools/cpa-calculator">CPA Calculator</a></li>
+          <li><a href="{{DEPTH_PREFIX}}free-tools/interest-explorer">Interest Explorer</a></li>
+          <li><a href="{{DEPTH_PREFIX}}free-tools/theme-detector">Theme Detector</a></li>
+          <li><a href="{{DEPTH_PREFIX}}university/index.html">NexusOS University</a></li>
+        </ul>
+      </div>
+
+      <div class="footer_col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="{{DEPTH_PREFIX}}about/index.html">About</a></li>
+          <li><a href="{{DEPTH_PREFIX}}contact/index.html">Contact</a></li>
+          <li><a href="{{DEPTH_PREFIX}}pricing/index.html">Pricing</a></li>
+          <li><a href="{{DEPTH_PREFIX}}affiliate/index.html">Affiliate</a></li>
+          <li><a href="{{DEPTH_PREFIX}}privacy-policy/index.html">Privacy Policy</a></li>
+          <li><a href="{{DEPTH_PREFIX}}terms-and-conditions/index.html">Terms</a></li>
+          <li><a href="{{DEPTH_PREFIX}}cookie-policy/index.html">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer_bottom">
+      <p>&copy; 2025 NexusOS Technologies Pvt Ltd. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- ============ /FOOTER ============ -->
+
+</div><!-- .global_elements -->
+</div><!-- .page-wrapper -->
+
+<!-- ============ SCRIPTS ============ -->
+<script type="text/javascript">
+!function(){var d=!1;function l(){if(!d){d=!0;document.querySelectorAll("[data-delayed-src]").forEach(function(s){s.src=s.dataset.delayedSrc;s.type="text/javascript"})}}["scroll","click","touchstart","mousemove","keydown"].forEach(function(e){document.addEventListener(e,l,{once:!0})});setTimeout(l,5000)}()
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  /* ---- Scroll-triggered nx-reveal animations ---- */
+  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!prefersReducedMotion) {
+    var reveals = document.querySelectorAll('.nx-reveal');
+    if (reveals.length && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+      gsap.registerPlugin(ScrollTrigger);
+      reveals.forEach(function(el) {
+        gsap.from(el, {
+          y: 40,
+          opacity: 0,
+          duration: 0.8,
+          ease: 'power3.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 85%',
+            once: true
+          }
+        });
+      });
+    }
+
+    var revealChildren = document.querySelectorAll('.nx-reveal-child');
+    if (revealChildren.length && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+      gsap.registerPlugin(ScrollTrigger);
+      revealChildren.forEach(function(el) {
+        gsap.from(el.children, {
+          y: 30,
+          opacity: 0,
+          duration: 0.6,
+          ease: 'power3.out',
+          stagger: 0.08,
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 85%',
+            once: true
+          }
+        });
+      });
+    }
+  } else {
+    /* Reduced motion: show everything immediately */
+    document.querySelectorAll('.nx-reveal, .nx-reveal-child').forEach(function(el) {
+      el.style.opacity = '1';
+      el.style.transform = 'none';
+    });
+    document.querySelectorAll('.nx-reveal-child > *').forEach(function(el) {
+      el.style.opacity = '1';
+      el.style.transform = 'none';
+    });
+  }
+
+  /* ---- Nav background on scroll ---- */
+  var nav = document.querySelector('.mega-nav');
+  if (nav) {
+    window.addEventListener('scroll', function() {
+      nav.classList.toggle('is-scrolled', window.scrollY > 20);
+    }, { passive: true });
+  }
+
+  /* ---- Close mobile menu on link click ---- */
+  var mobileLinks = document.querySelectorAll('.mega-nav__mobile-overlay a');
+  mobileLinks.forEach(function(link) {
+    link.addEventListener('click', function() {
+      var navEl = document.querySelector('.mega-nav');
+      if (navEl) {
+        navEl.setAttribute('data-menu-open', 'false');
+        var btn = navEl.querySelector('.mega-nav__hamburger');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+});
+</script>
+
+{{EXTRA_SCRIPTS}}
+</body>
+</html>
